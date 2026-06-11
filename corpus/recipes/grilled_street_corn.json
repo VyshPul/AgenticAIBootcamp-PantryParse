@@ -1,0 +1,67 @@
+{
+  "id": "grilled_street_corn",
+  "title": "Grilled Street Corn",
+  "description": "Corn grilled and topped with creamy chili lime sauce.",
+  "ingredients": [
+    {
+      "raw": "2 cups corn",
+      "name": "corn",
+      "quantity": 2,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "2 cups mayonnaise",
+      "name": "mayonnaise",
+      "quantity": 2,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "2 tablespoons lime juice",
+      "name": "lime juice",
+      "quantity": 2,
+      "unit": "tablespoon",
+      "optional": false
+    },
+    {
+      "raw": "1 teaspoon chili powder",
+      "name": "chili powder",
+      "quantity": 1,
+      "unit": "teaspoon",
+      "optional": false
+    },
+    {
+      "raw": "1 cup cotija cheese",
+      "name": "cotija cheese",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup cilantro",
+      "name": "cilantro",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    }
+  ],
+  "instructions": [
+    "Preheat the grill to medium-high heat.",
+    "Season or marinate the main ingredients.",
+    "Place ingredients on the grill in an even layer.",
+    "Cook, turning as needed, until browned and cooked through.",
+    "Rest briefly, garnish, and serve."
+  ],
+  "tags": [
+    "grill",
+    "mexican",
+    "quick",
+    "vegetarian"
+  ],
+  "cuisine": "mexican",
+  "cooking_type": "grill",
+  "meal_type": "main",
+  "difficulty": "easy",
+  "total_time_minutes": 25
+}

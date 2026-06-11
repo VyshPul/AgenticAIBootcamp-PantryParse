@@ -1,0 +1,49 @@
+{
+  "id": "sub_bell_pepper_cooking",
+  "ingredient": "bell pepper",
+  "context": "cooking",
+  "substitutes": [
+    {
+      "name": "zucchini",
+      "ratio": "1 cup bell pepper = 1 cup chopped zucchini",
+      "household_likelihood": "high",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use zucchini when bell pepper is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "mushrooms",
+      "ratio": "1 cup bell pepper = 1 cup sliced mushrooms",
+      "household_likelihood": "medium",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use mushrooms when bell pepper is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "carrot plus celery",
+      "ratio": "1 cup bell pepper = 1/2 cup diced carrot plus 1/2 cup diced celery",
+      "household_likelihood": "low",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use carrot plus celery when bell pepper is unavailable; adjust taste and texture as needed."
+    }
+  ]
+}

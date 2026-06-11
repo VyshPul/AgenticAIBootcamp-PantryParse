@@ -1,0 +1,75 @@
+{
+  "id": "baked_samosa_puffs",
+  "title": "Baked Samosa Puffs",
+  "description": "Flaky baked puffs filled with spiced potato and peas.",
+  "ingredients": [
+    {
+      "raw": "2 cups puff pastry",
+      "name": "puff pastry",
+      "quantity": 2,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "2 cups potato",
+      "name": "potato",
+      "quantity": 2,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup peas",
+      "name": "peas",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup onion",
+      "name": "onion",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 teaspoon cumin",
+      "name": "cumin",
+      "quantity": 1,
+      "unit": "teaspoon",
+      "optional": false
+    },
+    {
+      "raw": "1 teaspoon garam masala",
+      "name": "garam masala",
+      "quantity": 1,
+      "unit": "teaspoon",
+      "optional": false
+    },
+    {
+      "raw": "2 tablespoons vegetable oil",
+      "name": "vegetable oil",
+      "quantity": 2,
+      "unit": "tablespoon",
+      "optional": false
+    }
+  ],
+  "instructions": [
+    "Preheat the oven and prepare the baking pan.",
+    "Combine dry ingredients in one bowl.",
+    "Combine wet ingredients in a separate bowl.",
+    "Mix wet and dry ingredients until just combined.",
+    "Bake until set and lightly browned.",
+    "Cool slightly before serving."
+  ],
+  "tags": [
+    "baking",
+    "family",
+    "indian",
+    "vegetarian"
+  ],
+  "cuisine": "indian",
+  "cooking_type": "baking",
+  "meal_type": "main",
+  "difficulty": "medium",
+  "total_time_minutes": 50
+}

@@ -1,0 +1,81 @@
+{
+  "id": "seekh_kebab_patties",
+  "title": "Seekh Kebab Patties",
+  "description": "Spiced ground meat patties grilled until browned.",
+  "ingredients": [
+    {
+      "raw": "2 cups ground meat",
+      "name": "ground meat",
+      "quantity": 2,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "2 cups onion",
+      "name": "onion",
+      "quantity": 2,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup garlic",
+      "name": "garlic",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup ginger",
+      "name": "ginger",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup cilantro",
+      "name": "cilantro",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 teaspoon cumin",
+      "name": "cumin",
+      "quantity": 1,
+      "unit": "teaspoon",
+      "optional": false
+    },
+    {
+      "raw": "1 teaspoon garam masala",
+      "name": "garam masala",
+      "quantity": 1,
+      "unit": "teaspoon",
+      "optional": false
+    },
+    {
+      "raw": "1 teaspoon salt",
+      "name": "salt",
+      "quantity": 1,
+      "unit": "teaspoon",
+      "optional": false
+    }
+  ],
+  "instructions": [
+    "Preheat the grill to medium-high heat.",
+    "Season or marinate the main ingredients.",
+    "Place ingredients on the grill in an even layer.",
+    "Cook, turning as needed, until browned and cooked through.",
+    "Rest briefly, garnish, and serve."
+  ],
+  "tags": [
+    "family",
+    "grill",
+    "indian",
+    "vegetarian"
+  ],
+  "cuisine": "indian",
+  "cooking_type": "grill",
+  "meal_type": "main",
+  "difficulty": "easy",
+  "total_time_minutes": 35
+}

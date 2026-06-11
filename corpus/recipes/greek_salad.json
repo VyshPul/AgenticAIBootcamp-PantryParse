@@ -1,0 +1,81 @@
+{
+  "id": "greek_salad",
+  "title": "Greek Salad",
+  "description": "Tomatoes, cucumber, olives, and feta with olive oil.",
+  "ingredients": [
+    {
+      "raw": "2 cups cucumber",
+      "name": "cucumber",
+      "quantity": 2,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "2 cups tomato",
+      "name": "tomato",
+      "quantity": 2,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup red onion",
+      "name": "red onion",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup feta cheese",
+      "name": "feta cheese",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup olives",
+      "name": "olives",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "2 tablespoons olive oil",
+      "name": "olive oil",
+      "quantity": 2,
+      "unit": "tablespoon",
+      "optional": false
+    },
+    {
+      "raw": "2 tablespoons lemon juice",
+      "name": "lemon juice",
+      "quantity": 2,
+      "unit": "tablespoon",
+      "optional": false
+    },
+    {
+      "raw": "1 teaspoon oregano",
+      "name": "oregano",
+      "quantity": 1,
+      "unit": "teaspoon",
+      "optional": false
+    }
+  ],
+  "instructions": [
+    "Prepare and measure all ingredients.",
+    "Combine the main ingredients in a large bowl.",
+    "Add seasonings, herbs, and dressing ingredients.",
+    "Toss or mix until evenly combined.",
+    "Taste, adjust seasoning, and serve chilled or at room temperature."
+  ],
+  "tags": [
+    "mediterranean",
+    "no cooking",
+    "quick",
+    "vegetarian"
+  ],
+  "cuisine": "mediterranean",
+  "cooking_type": "no cooking",
+  "meal_type": "main",
+  "difficulty": "easy",
+  "total_time_minutes": 15
+}

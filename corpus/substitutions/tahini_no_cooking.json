@@ -1,0 +1,49 @@
+{
+  "id": "sub_tahini_no_cooking",
+  "ingredient": "tahini",
+  "context": "no cooking",
+  "substitutes": [
+    {
+      "name": "peanut butter",
+      "ratio": "1 tablespoon tahini = 1 tablespoon peanut butter",
+      "household_likelihood": "high",
+      "best_for": [
+        "no cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use peanut butter when tahini is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "almond butter",
+      "ratio": "1 tablespoon tahini = 1 tablespoon almond butter",
+      "household_likelihood": "medium",
+      "best_for": [
+        "no cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use almond butter when tahini is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "sesame oil plus yogurt",
+      "ratio": "1 tablespoon tahini = yogurt plus a few drops sesame oil",
+      "household_likelihood": "low",
+      "best_for": [
+        "no cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use sesame oil plus yogurt when tahini is unavailable; adjust taste and texture as needed."
+    }
+  ]
+}

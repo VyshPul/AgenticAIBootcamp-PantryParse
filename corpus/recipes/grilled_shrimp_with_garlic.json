@@ -1,0 +1,74 @@
+{
+  "id": "grilled_shrimp_with_garlic",
+  "title": "Grilled Shrimp with Garlic",
+  "description": "Shrimp grilled with garlic, lemon, and olive oil.",
+  "ingredients": [
+    {
+      "raw": "2 cups shrimp",
+      "name": "shrimp",
+      "quantity": 2,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "2 cups garlic",
+      "name": "garlic",
+      "quantity": 2,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "2 tablespoons lemon juice",
+      "name": "lemon juice",
+      "quantity": 2,
+      "unit": "tablespoon",
+      "optional": false
+    },
+    {
+      "raw": "2 tablespoons olive oil",
+      "name": "olive oil",
+      "quantity": 2,
+      "unit": "tablespoon",
+      "optional": false
+    },
+    {
+      "raw": "1 cup parsley",
+      "name": "parsley",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 teaspoon paprika",
+      "name": "paprika",
+      "quantity": 1,
+      "unit": "teaspoon",
+      "optional": false
+    },
+    {
+      "raw": "1 teaspoon salt",
+      "name": "salt",
+      "quantity": 1,
+      "unit": "teaspoon",
+      "optional": false
+    }
+  ],
+  "instructions": [
+    "Preheat the grill to medium-high heat.",
+    "Season or marinate the main ingredients.",
+    "Place ingredients on the grill in an even layer.",
+    "Cook, turning as needed, until browned and cooked through.",
+    "Rest briefly, garnish, and serve."
+  ],
+  "tags": [
+    "grill",
+    "mediterranean",
+    "protein",
+    "quick"
+  ],
+  "cuisine": "mediterranean",
+  "cooking_type": "grill",
+  "meal_type": "main",
+  "difficulty": "easy",
+  "total_time_minutes": 20
+}

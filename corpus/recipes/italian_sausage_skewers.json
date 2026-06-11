@@ -1,0 +1,67 @@
+{
+  "id": "italian_sausage_skewers",
+  "title": "Italian Sausage Skewers",
+  "description": "Sausage, peppers, and onions grilled on skewers.",
+  "ingredients": [
+    {
+      "raw": "2 cups italian sausage",
+      "name": "italian sausage",
+      "quantity": 2,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "2 cups bell pepper",
+      "name": "bell pepper",
+      "quantity": 2,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup onion",
+      "name": "onion",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "2 tablespoons olive oil",
+      "name": "olive oil",
+      "quantity": 2,
+      "unit": "tablespoon",
+      "optional": false
+    },
+    {
+      "raw": "1 teaspoon oregano",
+      "name": "oregano",
+      "quantity": 1,
+      "unit": "teaspoon",
+      "optional": false
+    },
+    {
+      "raw": "1 cup garlic",
+      "name": "garlic",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    }
+  ],
+  "instructions": [
+    "Preheat the grill to medium-high heat.",
+    "Season or marinate the main ingredients.",
+    "Place ingredients on the grill in an even layer.",
+    "Cook, turning as needed, until browned and cooked through.",
+    "Rest briefly, garnish, and serve."
+  ],
+  "tags": [
+    "grill",
+    "italian",
+    "quick",
+    "vegetarian"
+  ],
+  "cuisine": "italian",
+  "cooking_type": "grill",
+  "meal_type": "main",
+  "difficulty": "easy",
+  "total_time_minutes": 30
+}

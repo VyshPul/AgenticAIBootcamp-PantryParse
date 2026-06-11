@@ -1,0 +1,67 @@
+{
+  "id": "antipasto_plate",
+  "title": "Antipasto Plate",
+  "description": "Cheese, olives, vegetables, and cured meat.",
+  "ingredients": [
+    {
+      "raw": "2 cups mozzarella cheese",
+      "name": "mozzarella cheese",
+      "quantity": 2,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "2 cups olives",
+      "name": "olives",
+      "quantity": 2,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup roasted red pepper",
+      "name": "roasted red pepper",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup salami",
+      "name": "salami",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup crackers",
+      "name": "crackers",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "2 tablespoons olive oil",
+      "name": "olive oil",
+      "quantity": 2,
+      "unit": "tablespoon",
+      "optional": false
+    }
+  ],
+  "instructions": [
+    "Prepare and measure all ingredients.",
+    "Combine the main ingredients in a large bowl.",
+    "Add seasonings, herbs, and dressing ingredients.",
+    "Toss or mix until evenly combined.",
+    "Taste, adjust seasoning, and serve chilled or at room temperature."
+  ],
+  "tags": [
+    "italian",
+    "no cooking",
+    "quick",
+    "vegetarian"
+  ],
+  "cuisine": "italian",
+  "cooking_type": "no cooking",
+  "meal_type": "main",
+  "difficulty": "easy",
+  "total_time_minutes": 10
+}

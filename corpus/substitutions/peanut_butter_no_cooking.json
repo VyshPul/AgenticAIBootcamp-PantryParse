@@ -1,0 +1,49 @@
+{
+  "id": "sub_peanut_butter_no_cooking",
+  "ingredient": "peanut butter",
+  "context": "no cooking",
+  "substitutes": [
+    {
+      "name": "almond butter",
+      "ratio": "1 tablespoon peanut butter = 1 tablespoon almond butter",
+      "household_likelihood": "high",
+      "best_for": [
+        "no cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use almond butter when peanut butter is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "tahini",
+      "ratio": "1 tablespoon peanut butter = 1 tablespoon tahini",
+      "household_likelihood": "medium",
+      "best_for": [
+        "no cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use tahini when peanut butter is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "sunflower seed butter",
+      "ratio": "1 tablespoon peanut butter = 1 tablespoon sunflower seed butter",
+      "household_likelihood": "low",
+      "best_for": [
+        "no cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use sunflower seed butter when peanut butter is unavailable; adjust taste and texture as needed."
+    }
+  ]
+}

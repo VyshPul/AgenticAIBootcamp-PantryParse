@@ -1,0 +1,49 @@
+{
+  "id": "sub_tomato_sauce_cooking",
+  "ingredient": "tomato sauce",
+  "context": "cooking",
+  "substitutes": [
+    {
+      "name": "crushed tomatoes",
+      "ratio": "1 cup tomato sauce = 1 cup crushed tomatoes blended",
+      "household_likelihood": "high",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use crushed tomatoes when tomato sauce is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "tomato paste plus water",
+      "ratio": "1 cup tomato sauce = 1/2 cup tomato paste plus 1/2 cup water",
+      "household_likelihood": "medium",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use tomato paste plus water when tomato sauce is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "canned tomatoes",
+      "ratio": "1 cup tomato sauce = 1 cup canned tomatoes simmered and blended",
+      "household_likelihood": "low",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use canned tomatoes when tomato sauce is unavailable; adjust taste and texture as needed."
+    }
+  ]
+}

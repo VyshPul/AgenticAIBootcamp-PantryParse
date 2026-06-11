@@ -1,0 +1,61 @@
+{
+  "id": "garlic_bread",
+  "title": "Garlic Bread",
+  "description": "Toasted bread with garlic butter and parsley.",
+  "ingredients": [
+    {
+      "raw": "2 cups bread",
+      "name": "bread",
+      "quantity": 2,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "2 cups butter",
+      "name": "butter",
+      "quantity": 2,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup garlic",
+      "name": "garlic",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup parsley",
+      "name": "parsley",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup parmesan cheese",
+      "name": "parmesan cheese",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    }
+  ],
+  "instructions": [
+    "Preheat the oven and prepare the baking pan.",
+    "Combine dry ingredients in one bowl.",
+    "Combine wet ingredients in a separate bowl.",
+    "Mix wet and dry ingredients until just combined.",
+    "Bake until set and lightly browned.",
+    "Cool slightly before serving."
+  ],
+  "tags": [
+    "baking",
+    "italian",
+    "quick",
+    "vegetarian"
+  ],
+  "cuisine": "italian",
+  "cooking_type": "baking",
+  "meal_type": "dessert",
+  "difficulty": "easy",
+  "total_time_minutes": 20
+}

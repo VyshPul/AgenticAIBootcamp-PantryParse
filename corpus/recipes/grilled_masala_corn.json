@@ -1,0 +1,74 @@
+{
+  "id": "grilled_masala_corn",
+  "title": "Grilled Masala Corn",
+  "description": "Corn grilled and rubbed with lime, chili, and spices.",
+  "ingredients": [
+    {
+      "raw": "2 cups corn",
+      "name": "corn",
+      "quantity": 2,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "2 tablespoons lime juice",
+      "name": "lime juice",
+      "quantity": 2,
+      "unit": "tablespoon",
+      "optional": false
+    },
+    {
+      "raw": "1 cup butter",
+      "name": "butter",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 teaspoon chili powder",
+      "name": "chili powder",
+      "quantity": 1,
+      "unit": "teaspoon",
+      "optional": false
+    },
+    {
+      "raw": "1 teaspoon cumin",
+      "name": "cumin",
+      "quantity": 1,
+      "unit": "teaspoon",
+      "optional": false
+    },
+    {
+      "raw": "1 teaspoon salt",
+      "name": "salt",
+      "quantity": 1,
+      "unit": "teaspoon",
+      "optional": false
+    },
+    {
+      "raw": "1 cup cilantro",
+      "name": "cilantro",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    }
+  ],
+  "instructions": [
+    "Preheat the grill to medium-high heat.",
+    "Season or marinate the main ingredients.",
+    "Place ingredients on the grill in an even layer.",
+    "Cook, turning as needed, until browned and cooked through.",
+    "Rest briefly, garnish, and serve."
+  ],
+  "tags": [
+    "grill",
+    "indian",
+    "quick",
+    "vegetarian"
+  ],
+  "cuisine": "indian",
+  "cooking_type": "grill",
+  "meal_type": "main",
+  "difficulty": "easy",
+  "total_time_minutes": 20
+}

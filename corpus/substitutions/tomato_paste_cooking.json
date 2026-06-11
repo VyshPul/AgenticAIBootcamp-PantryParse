@@ -1,0 +1,49 @@
+{
+  "id": "sub_tomato_paste_cooking",
+  "ingredient": "tomato paste",
+  "context": "cooking",
+  "substitutes": [
+    {
+      "name": "tomato sauce reduced",
+      "ratio": "1 tablespoon tomato paste = 3 tablespoons tomato sauce reduced",
+      "household_likelihood": "high",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use tomato sauce reduced when tomato paste is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "ketchup",
+      "ratio": "1 tablespoon tomato paste = 1 tablespoon ketchup in casual recipes",
+      "household_likelihood": "medium",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use ketchup when tomato paste is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "canned tomatoes reduced",
+      "ratio": "1 tablespoon tomato paste = 1/4 cup canned tomatoes cooked down",
+      "household_likelihood": "low",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use canned tomatoes reduced when tomato paste is unavailable; adjust taste and texture as needed."
+    }
+  ]
+}

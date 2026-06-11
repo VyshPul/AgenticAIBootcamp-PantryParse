@@ -1,0 +1,49 @@
+{
+  "id": "sub_brown_sugar_baking",
+  "ingredient": "brown sugar",
+  "context": "baking",
+  "substitutes": [
+    {
+      "name": "white sugar plus molasses",
+      "ratio": "1 cup brown sugar = 1 cup sugar plus 1 tablespoon molasses",
+      "household_likelihood": "high",
+      "best_for": [
+        "baking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use white sugar plus molasses when brown sugar is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "white sugar",
+      "ratio": "1 cup brown sugar = 1 cup white sugar",
+      "household_likelihood": "medium",
+      "best_for": [
+        "baking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use white sugar when brown sugar is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "coconut sugar",
+      "ratio": "1 cup brown sugar = 1 cup coconut sugar",
+      "household_likelihood": "low",
+      "best_for": [
+        "baking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use coconut sugar when brown sugar is unavailable; adjust taste and texture as needed."
+    }
+  ]
+}

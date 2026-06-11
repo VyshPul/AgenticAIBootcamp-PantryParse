@@ -1,0 +1,74 @@
+{
+  "id": "grilled_shrimp_tostadas",
+  "title": "Grilled Shrimp Tostadas",
+  "description": "Grilled shrimp served on crisp tostadas with slaw.",
+  "ingredients": [
+    {
+      "raw": "2 cups shrimp",
+      "name": "shrimp",
+      "quantity": 2,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "2 cups tostada shells",
+      "name": "tostada shells",
+      "quantity": 2,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup cabbage",
+      "name": "cabbage",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "2 tablespoons lime juice",
+      "name": "lime juice",
+      "quantity": 2,
+      "unit": "tablespoon",
+      "optional": false
+    },
+    {
+      "raw": "1 teaspoon chili powder",
+      "name": "chili powder",
+      "quantity": 1,
+      "unit": "teaspoon",
+      "optional": false
+    },
+    {
+      "raw": "1 cup avocado",
+      "name": "avocado",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup cilantro",
+      "name": "cilantro",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    }
+  ],
+  "instructions": [
+    "Preheat the grill to medium-high heat.",
+    "Season or marinate the main ingredients.",
+    "Place ingredients on the grill in an even layer.",
+    "Cook, turning as needed, until browned and cooked through.",
+    "Rest briefly, garnish, and serve."
+  ],
+  "tags": [
+    "grill",
+    "mexican",
+    "protein",
+    "quick"
+  ],
+  "cuisine": "mexican",
+  "cooking_type": "grill",
+  "meal_type": "main",
+  "difficulty": "easy",
+  "total_time_minutes": 25
+}

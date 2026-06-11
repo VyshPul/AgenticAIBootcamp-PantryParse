@@ -1,0 +1,49 @@
+{
+  "id": "sub_cheddar_cheese_cooking",
+  "ingredient": "cheddar cheese",
+  "context": "cooking",
+  "substitutes": [
+    {
+      "name": "monterey jack cheese",
+      "ratio": "1 cup cheddar = 1 cup monterey jack",
+      "household_likelihood": "high",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use monterey jack cheese when cheddar cheese is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "colby cheese",
+      "ratio": "1 cup cheddar = 1 cup colby",
+      "household_likelihood": "medium",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use colby cheese when cheddar cheese is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "mozzarella cheese",
+      "ratio": "1 cup cheddar = 1 cup mozzarella for melt",
+      "household_likelihood": "low",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use mozzarella cheese when cheddar cheese is unavailable; adjust taste and texture as needed."
+    }
+  ]
+}

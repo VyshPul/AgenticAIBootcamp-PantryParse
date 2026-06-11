@@ -1,0 +1,49 @@
+{
+  "id": "sub_olive_oil_cooking",
+  "ingredient": "olive oil",
+  "context": "cooking",
+  "substitutes": [
+    {
+      "name": "vegetable oil",
+      "ratio": "1 tablespoon olive oil = 1 tablespoon vegetable oil",
+      "household_likelihood": "high",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use vegetable oil when olive oil is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "canola oil",
+      "ratio": "1 tablespoon olive oil = 1 tablespoon canola oil",
+      "household_likelihood": "medium",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use canola oil when olive oil is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "butter",
+      "ratio": "1 tablespoon olive oil = 1 tablespoon melted butter",
+      "household_likelihood": "low",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use butter when olive oil is unavailable; adjust taste and texture as needed."
+    }
+  ]
+}

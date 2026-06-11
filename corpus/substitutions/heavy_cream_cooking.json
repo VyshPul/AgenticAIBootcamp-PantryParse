@@ -1,0 +1,49 @@
+{
+  "id": "sub_heavy_cream_cooking",
+  "ingredient": "heavy cream",
+  "context": "cooking",
+  "substitutes": [
+    {
+      "name": "milk plus butter",
+      "ratio": "1 cup heavy cream = 3/4 cup milk plus 1/4 cup melted butter",
+      "household_likelihood": "high",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use milk plus butter when heavy cream is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "half-and-half",
+      "ratio": "1 cup heavy cream = 1 cup half-and-half for lighter sauces",
+      "household_likelihood": "medium",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use half-and-half when heavy cream is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "evaporated milk",
+      "ratio": "1 cup heavy cream = 1 cup evaporated milk",
+      "household_likelihood": "low",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use evaporated milk when heavy cream is unavailable; adjust taste and texture as needed."
+    }
+  ]
+}

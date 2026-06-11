@@ -1,0 +1,49 @@
+{
+  "id": "sub_paprika_cooking",
+  "ingredient": "paprika",
+  "context": "cooking",
+  "substitutes": [
+    {
+      "name": "chili powder",
+      "ratio": "1 teaspoon paprika = 1 teaspoon chili powder for spicier dishes",
+      "household_likelihood": "high",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use chili powder when paprika is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "cayenne",
+      "ratio": "1 teaspoon paprika = small pinch cayenne for heat",
+      "household_likelihood": "medium",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use cayenne when paprika is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "smoked paprika",
+      "ratio": "1 teaspoon paprika = 1 teaspoon smoked paprika",
+      "household_likelihood": "low",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use smoked paprika when paprika is unavailable; adjust taste and texture as needed."
+    }
+  ]
+}

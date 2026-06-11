@@ -1,0 +1,74 @@
+{
+  "id": "grilled_vegetable_panini",
+  "title": "Grilled Vegetable Panini",
+  "description": "Grilled vegetables layered with mozzarella in bread.",
+  "ingredients": [
+    {
+      "raw": "2 cups bread",
+      "name": "bread",
+      "quantity": 2,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "2 cups zucchini",
+      "name": "zucchini",
+      "quantity": 2,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup bell pepper",
+      "name": "bell pepper",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup eggplant",
+      "name": "eggplant",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup mozzarella cheese",
+      "name": "mozzarella cheese",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "2 tablespoons olive oil",
+      "name": "olive oil",
+      "quantity": 2,
+      "unit": "tablespoon",
+      "optional": false
+    },
+    {
+      "raw": "1 cup basil pesto",
+      "name": "basil pesto",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    }
+  ],
+  "instructions": [
+    "Preheat the grill to medium-high heat.",
+    "Season or marinate the main ingredients.",
+    "Place ingredients on the grill in an even layer.",
+    "Cook, turning as needed, until browned and cooked through.",
+    "Rest briefly, garnish, and serve."
+  ],
+  "tags": [
+    "grill",
+    "italian",
+    "quick",
+    "vegetarian"
+  ],
+  "cuisine": "italian",
+  "cooking_type": "grill",
+  "meal_type": "main",
+  "difficulty": "easy",
+  "total_time_minutes": 25
+}

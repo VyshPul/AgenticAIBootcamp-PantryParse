@@ -1,0 +1,49 @@
+{
+  "id": "sub_black_beans_cooking",
+  "ingredient": "black beans",
+  "context": "cooking",
+  "substitutes": [
+    {
+      "name": "pinto beans",
+      "ratio": "1 cup black beans = 1 cup pinto beans",
+      "household_likelihood": "high",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use pinto beans when black beans is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "kidney beans",
+      "ratio": "1 cup black beans = 1 cup kidney beans",
+      "household_likelihood": "medium",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use kidney beans when black beans is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "chickpeas",
+      "ratio": "1 cup black beans = 1 cup chickpeas",
+      "household_likelihood": "low",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use chickpeas when black beans is unavailable; adjust taste and texture as needed."
+    }
+  ]
+}

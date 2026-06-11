@@ -1,0 +1,74 @@
+{
+  "id": "grilled_eggplant_with_tahini",
+  "title": "Grilled Eggplant with Tahini",
+  "description": "Charred eggplant topped with tahini lemon sauce.",
+  "ingredients": [
+    {
+      "raw": "2 cups eggplant",
+      "name": "eggplant",
+      "quantity": 2,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "2 cups tahini",
+      "name": "tahini",
+      "quantity": 2,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "2 tablespoons lemon juice",
+      "name": "lemon juice",
+      "quantity": 2,
+      "unit": "tablespoon",
+      "optional": false
+    },
+    {
+      "raw": "1 cup garlic",
+      "name": "garlic",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "2 tablespoons olive oil",
+      "name": "olive oil",
+      "quantity": 2,
+      "unit": "tablespoon",
+      "optional": false
+    },
+    {
+      "raw": "1 cup parsley",
+      "name": "parsley",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 teaspoon salt",
+      "name": "salt",
+      "quantity": 1,
+      "unit": "teaspoon",
+      "optional": false
+    }
+  ],
+  "instructions": [
+    "Preheat the grill to medium-high heat.",
+    "Season or marinate the main ingredients.",
+    "Place ingredients on the grill in an even layer.",
+    "Cook, turning as needed, until browned and cooked through.",
+    "Rest briefly, garnish, and serve."
+  ],
+  "tags": [
+    "grill",
+    "mediterranean",
+    "quick",
+    "vegetarian"
+  ],
+  "cuisine": "mediterranean",
+  "cooking_type": "grill",
+  "meal_type": "main",
+  "difficulty": "easy",
+  "total_time_minutes": 25
+}

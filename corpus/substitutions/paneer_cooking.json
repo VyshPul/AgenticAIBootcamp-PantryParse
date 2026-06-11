@@ -1,0 +1,49 @@
+{
+  "id": "sub_paneer_cooking",
+  "ingredient": "paneer",
+  "context": "cooking",
+  "substitutes": [
+    {
+      "name": "firm tofu",
+      "ratio": "1 cup paneer = 1 cup firm tofu",
+      "household_likelihood": "high",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use firm tofu when paneer is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "halloumi cheese",
+      "ratio": "1 cup paneer = 1 cup halloumi",
+      "household_likelihood": "medium",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use halloumi cheese when paneer is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "queso fresco",
+      "ratio": "1 cup paneer = 1 cup queso fresco",
+      "household_likelihood": "low",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use queso fresco when paneer is unavailable; adjust taste and texture as needed."
+    }
+  ]
+}

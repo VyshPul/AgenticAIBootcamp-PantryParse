@@ -1,0 +1,75 @@
+{
+  "id": "apple_crisp",
+  "title": "Apple Crisp",
+  "description": "Baked apples topped with oats, butter, and cinnamon.",
+  "ingredients": [
+    {
+      "raw": "2 cups apple",
+      "name": "apple",
+      "quantity": 2,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "2 cups oats",
+      "name": "oats",
+      "quantity": 2,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup brown sugar",
+      "name": "brown sugar",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup butter",
+      "name": "butter",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 teaspoon cinnamon",
+      "name": "cinnamon",
+      "quantity": 1,
+      "unit": "teaspoon",
+      "optional": false
+    },
+    {
+      "raw": "1 cup all-purpose flour",
+      "name": "all-purpose flour",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "2 tablespoons lemon juice",
+      "name": "lemon juice",
+      "quantity": 2,
+      "unit": "tablespoon",
+      "optional": false
+    }
+  ],
+  "instructions": [
+    "Preheat the oven and prepare the baking pan.",
+    "Combine dry ingredients in one bowl.",
+    "Combine wet ingredients in a separate bowl.",
+    "Mix wet and dry ingredients until just combined.",
+    "Bake until set and lightly browned.",
+    "Cool slightly before serving."
+  ],
+  "tags": [
+    "american",
+    "baking",
+    "family",
+    "vegetarian"
+  ],
+  "cuisine": "american",
+  "cooking_type": "baking",
+  "meal_type": "dessert",
+  "difficulty": "medium",
+  "total_time_minutes": 50
+}

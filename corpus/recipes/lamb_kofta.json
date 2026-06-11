@@ -1,0 +1,74 @@
+{
+  "id": "lamb_kofta",
+  "title": "Lamb Kofta",
+  "description": "Ground lamb patties with cumin, parsley, and garlic.",
+  "ingredients": [
+    {
+      "raw": "2 cups ground lamb",
+      "name": "ground lamb",
+      "quantity": 2,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "2 cups onion",
+      "name": "onion",
+      "quantity": 2,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup garlic",
+      "name": "garlic",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup parsley",
+      "name": "parsley",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 teaspoon cumin",
+      "name": "cumin",
+      "quantity": 1,
+      "unit": "teaspoon",
+      "optional": false
+    },
+    {
+      "raw": "1 teaspoon paprika",
+      "name": "paprika",
+      "quantity": 1,
+      "unit": "teaspoon",
+      "optional": false
+    },
+    {
+      "raw": "1 teaspoon salt",
+      "name": "salt",
+      "quantity": 1,
+      "unit": "teaspoon",
+      "optional": false
+    }
+  ],
+  "instructions": [
+    "Preheat the grill to medium-high heat.",
+    "Season or marinate the main ingredients.",
+    "Place ingredients on the grill in an even layer.",
+    "Cook, turning as needed, until browned and cooked through.",
+    "Rest briefly, garnish, and serve."
+  ],
+  "tags": [
+    "family",
+    "grill",
+    "mediterranean",
+    "protein"
+  ],
+  "cuisine": "mediterranean",
+  "cooking_type": "grill",
+  "meal_type": "main",
+  "difficulty": "easy",
+  "total_time_minutes": 35
+}

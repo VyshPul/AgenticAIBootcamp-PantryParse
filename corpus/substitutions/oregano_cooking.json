@@ -1,0 +1,49 @@
+{
+  "id": "sub_oregano_cooking",
+  "ingredient": "oregano",
+  "context": "cooking",
+  "substitutes": [
+    {
+      "name": "italian seasoning",
+      "ratio": "1 teaspoon oregano = 1 teaspoon italian seasoning",
+      "household_likelihood": "high",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use italian seasoning when oregano is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "thyme",
+      "ratio": "1 teaspoon oregano = 1 teaspoon thyme",
+      "household_likelihood": "medium",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use thyme when oregano is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "marjoram",
+      "ratio": "1 teaspoon oregano = 1 teaspoon marjoram",
+      "household_likelihood": "low",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use marjoram when oregano is unavailable; adjust taste and texture as needed."
+    }
+  ]
+}

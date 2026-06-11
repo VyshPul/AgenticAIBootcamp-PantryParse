@@ -1,0 +1,49 @@
+{
+  "id": "sub_honey_no_cooking",
+  "ingredient": "honey",
+  "context": "no cooking",
+  "substitutes": [
+    {
+      "name": "maple syrup",
+      "ratio": "1 tablespoon honey = 1 tablespoon maple syrup",
+      "household_likelihood": "high",
+      "best_for": [
+        "no cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use maple syrup when honey is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "sugar syrup",
+      "ratio": "1 tablespoon honey = 1 tablespoon simple syrup",
+      "household_likelihood": "medium",
+      "best_for": [
+        "no cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use sugar syrup when honey is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "agave nectar",
+      "ratio": "1 tablespoon honey = 1 tablespoon agave nectar",
+      "household_likelihood": "low",
+      "best_for": [
+        "no cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use agave nectar when honey is unavailable; adjust taste and texture as needed."
+    }
+  ]
+}

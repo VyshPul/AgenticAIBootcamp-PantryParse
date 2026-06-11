@@ -1,0 +1,49 @@
+{
+  "id": "sub_mayonnaise_no_cooking",
+  "ingredient": "mayonnaise",
+  "context": "no cooking",
+  "substitutes": [
+    {
+      "name": "plain yogurt",
+      "ratio": "1 cup mayonnaise = 1 cup plain yogurt",
+      "household_likelihood": "high",
+      "best_for": [
+        "no cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use plain yogurt when mayonnaise is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "sour cream",
+      "ratio": "1 cup mayonnaise = 1 cup sour cream",
+      "household_likelihood": "medium",
+      "best_for": [
+        "no cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use sour cream when mayonnaise is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "mashed avocado",
+      "ratio": "1 cup mayonnaise = 1 cup mashed avocado",
+      "household_likelihood": "low",
+      "best_for": [
+        "no cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use mashed avocado when mayonnaise is unavailable; adjust taste and texture as needed."
+    }
+  ]
+}

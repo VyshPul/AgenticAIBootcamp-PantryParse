@@ -1,0 +1,75 @@
+{
+  "id": "cornbread_muffins",
+  "title": "Cornbread Muffins",
+  "description": "Tender cornmeal muffins with a little sweetness.",
+  "ingredients": [
+    {
+      "raw": "2 cups cornmeal",
+      "name": "cornmeal",
+      "quantity": 2,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup all-purpose flour",
+      "name": "all-purpose flour",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup sugar",
+      "name": "sugar",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "2 large eggs",
+      "name": "egg",
+      "quantity": 2,
+      "unit": "large",
+      "optional": false
+    },
+    {
+      "raw": "1 cup milk",
+      "name": "milk",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup baking powder",
+      "name": "baking powder",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "2 tablespoons vegetable oil",
+      "name": "vegetable oil",
+      "quantity": 2,
+      "unit": "tablespoon",
+      "optional": false
+    }
+  ],
+  "instructions": [
+    "Preheat the oven and prepare the baking pan.",
+    "Combine dry ingredients in one bowl.",
+    "Combine wet ingredients in a separate bowl.",
+    "Mix wet and dry ingredients until just combined.",
+    "Bake until set and lightly browned.",
+    "Cool slightly before serving."
+  ],
+  "tags": [
+    "baking",
+    "mexican",
+    "quick",
+    "vegetarian"
+  ],
+  "cuisine": "mexican",
+  "cooking_type": "baking",
+  "meal_type": "dessert",
+  "difficulty": "easy",
+  "total_time_minutes": 30
+}

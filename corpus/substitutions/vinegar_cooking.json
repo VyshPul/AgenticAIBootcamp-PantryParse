@@ -1,0 +1,49 @@
+{
+  "id": "sub_vinegar_cooking",
+  "ingredient": "vinegar",
+  "context": "cooking",
+  "substitutes": [
+    {
+      "name": "lemon juice",
+      "ratio": "1 tablespoon vinegar = 1 tablespoon lemon juice",
+      "household_likelihood": "high",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use lemon juice when vinegar is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "lime juice",
+      "ratio": "1 tablespoon vinegar = 1 tablespoon lime juice",
+      "household_likelihood": "medium",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use lime juice when vinegar is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "white wine vinegar",
+      "ratio": "1 tablespoon vinegar = 1 tablespoon white wine vinegar",
+      "household_likelihood": "low",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use white wine vinegar when vinegar is unavailable; adjust taste and texture as needed."
+    }
+  ]
+}

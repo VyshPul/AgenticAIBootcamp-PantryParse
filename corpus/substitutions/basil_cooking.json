@@ -1,0 +1,49 @@
+{
+  "id": "sub_basil_cooking",
+  "ingredient": "basil",
+  "context": "cooking",
+  "substitutes": [
+    {
+      "name": "oregano",
+      "ratio": "1 tablespoon fresh basil = 1 teaspoon oregano in sauces",
+      "household_likelihood": "high",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use oregano when basil is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "italian seasoning",
+      "ratio": "1 tablespoon fresh basil = 1 teaspoon italian seasoning",
+      "household_likelihood": "medium",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use italian seasoning when basil is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "parsley",
+      "ratio": "1 tablespoon fresh basil = 1 tablespoon parsley for freshness",
+      "household_likelihood": "low",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use parsley when basil is unavailable; adjust taste and texture as needed."
+    }
+  ]
+}

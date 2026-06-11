@@ -1,0 +1,49 @@
+{
+  "id": "sub_onion_cooking",
+  "ingredient": "onion",
+  "context": "cooking",
+  "substitutes": [
+    {
+      "name": "shallot",
+      "ratio": "1 medium onion = 3 large shallots",
+      "household_likelihood": "high",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use shallot when onion is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "onion powder",
+      "ratio": "1 medium onion = 1 tablespoon onion powder",
+      "household_likelihood": "medium",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use onion powder when onion is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "leek",
+      "ratio": "1 medium onion = 1 cup sliced leek",
+      "household_likelihood": "low",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use leek when onion is unavailable; adjust taste and texture as needed."
+    }
+  ]
+}

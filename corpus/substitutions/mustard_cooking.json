@@ -1,0 +1,49 @@
+{
+  "id": "sub_mustard_cooking",
+  "ingredient": "mustard",
+  "context": "cooking",
+  "substitutes": [
+    {
+      "name": "mustard powder",
+      "ratio": "1 tablespoon mustard = 1 teaspoon mustard powder plus water",
+      "household_likelihood": "high",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use mustard powder when mustard is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "mayonnaise",
+      "ratio": "1 tablespoon mustard = 1 tablespoon mayonnaise for creaminess",
+      "household_likelihood": "medium",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use mayonnaise when mustard is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "horseradish",
+      "ratio": "1 tablespoon mustard = 1 teaspoon horseradish for heat",
+      "household_likelihood": "low",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use horseradish when mustard is unavailable; adjust taste and texture as needed."
+    }
+  ]
+}

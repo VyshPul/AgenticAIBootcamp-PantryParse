@@ -1,0 +1,49 @@
+{
+  "id": "sub_milk_baking",
+  "ingredient": "milk",
+  "context": "baking",
+  "substitutes": [
+    {
+      "name": "water plus butter",
+      "ratio": "1 cup milk = 1 cup water plus 1.5 teaspoons butter",
+      "household_likelihood": "high",
+      "best_for": [
+        "baking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use water plus butter when milk is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "plain yogurt thinned with water",
+      "ratio": "1 cup milk = 3/4 cup yogurt plus 1/4 cup water",
+      "household_likelihood": "medium",
+      "best_for": [
+        "baking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use plain yogurt thinned with water when milk is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "evaporated milk diluted with water",
+      "ratio": "1 cup milk = 1/2 cup evaporated milk plus 1/2 cup water",
+      "household_likelihood": "low",
+      "best_for": [
+        "baking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use evaporated milk diluted with water when milk is unavailable; adjust taste and texture as needed."
+    }
+  ]
+}

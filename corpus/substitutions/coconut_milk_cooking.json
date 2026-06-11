@@ -1,0 +1,49 @@
+{
+  "id": "sub_coconut_milk_cooking",
+  "ingredient": "coconut milk",
+  "context": "cooking",
+  "substitutes": [
+    {
+      "name": "heavy cream",
+      "ratio": "1 cup coconut milk = 1 cup heavy cream",
+      "household_likelihood": "high",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use heavy cream when coconut milk is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "evaporated milk",
+      "ratio": "1 cup coconut milk = 1 cup evaporated milk",
+      "household_likelihood": "medium",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use evaporated milk when coconut milk is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "milk plus cream",
+      "ratio": "1 cup coconut milk = 3/4 cup milk plus 1/4 cup cream",
+      "household_likelihood": "low",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use milk plus cream when coconut milk is unavailable; adjust taste and texture as needed."
+    }
+  ]
+}

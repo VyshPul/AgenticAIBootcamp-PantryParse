@@ -1,0 +1,68 @@
+{
+  "id": "margherita_pizza",
+  "title": "Margherita Pizza",
+  "description": "Baked pizza with tomato, mozzarella, and basil.",
+  "ingredients": [
+    {
+      "raw": "2 cups pizza dough",
+      "name": "pizza dough",
+      "quantity": 2,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "2 cups tomato sauce",
+      "name": "tomato sauce",
+      "quantity": 2,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup mozzarella cheese",
+      "name": "mozzarella cheese",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup basil",
+      "name": "basil",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "2 tablespoons olive oil",
+      "name": "olive oil",
+      "quantity": 2,
+      "unit": "tablespoon",
+      "optional": false
+    },
+    {
+      "raw": "1 teaspoon salt",
+      "name": "salt",
+      "quantity": 1,
+      "unit": "teaspoon",
+      "optional": false
+    }
+  ],
+  "instructions": [
+    "Preheat the oven and prepare the baking pan.",
+    "Combine dry ingredients in one bowl.",
+    "Combine wet ingredients in a separate bowl.",
+    "Mix wet and dry ingredients until just combined.",
+    "Bake until set and lightly browned.",
+    "Cool slightly before serving."
+  ],
+  "tags": [
+    "baking",
+    "family",
+    "italian",
+    "vegetarian"
+  ],
+  "cuisine": "italian",
+  "cooking_type": "baking",
+  "meal_type": "main",
+  "difficulty": "easy",
+  "total_time_minutes": 35
+}

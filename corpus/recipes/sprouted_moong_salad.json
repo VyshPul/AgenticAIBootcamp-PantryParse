@@ -1,0 +1,74 @@
+{
+  "id": "sprouted_moong_salad",
+  "title": "Sprouted Moong Salad",
+  "description": "Crunchy sprouted lentil salad with lemon and herbs.",
+  "ingredients": [
+    {
+      "raw": "2 cups sprouted mung beans",
+      "name": "sprouted mung beans",
+      "quantity": 2,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "2 cups cucumber",
+      "name": "cucumber",
+      "quantity": 2,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup tomato",
+      "name": "tomato",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup onion",
+      "name": "onion",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "2 tablespoons lemon juice",
+      "name": "lemon juice",
+      "quantity": 2,
+      "unit": "tablespoon",
+      "optional": false
+    },
+    {
+      "raw": "1 cup cilantro",
+      "name": "cilantro",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 teaspoon salt",
+      "name": "salt",
+      "quantity": 1,
+      "unit": "teaspoon",
+      "optional": false
+    }
+  ],
+  "instructions": [
+    "Prepare and measure all ingredients.",
+    "Combine the main ingredients in a large bowl.",
+    "Add seasonings, herbs, and dressing ingredients.",
+    "Toss or mix until evenly combined.",
+    "Taste, adjust seasoning, and serve chilled or at room temperature."
+  ],
+  "tags": [
+    "indian",
+    "no cooking",
+    "quick",
+    "vegetarian"
+  ],
+  "cuisine": "indian",
+  "cooking_type": "no cooking",
+  "meal_type": "main",
+  "difficulty": "easy",
+  "total_time_minutes": 15
+}

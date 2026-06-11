@@ -1,0 +1,60 @@
+{
+  "id": "apple_cheddar_snack_plate",
+  "title": "Apple Cheddar Snack Plate",
+  "description": "Apples, cheddar, nuts, and crackers.",
+  "ingredients": [
+    {
+      "raw": "2 cups apple",
+      "name": "apple",
+      "quantity": 2,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "2 cups cheddar cheese",
+      "name": "cheddar cheese",
+      "quantity": 2,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup crackers",
+      "name": "crackers",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup almonds",
+      "name": "almonds",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "2 tablespoons honey",
+      "name": "honey",
+      "quantity": 2,
+      "unit": "tablespoon",
+      "optional": false
+    }
+  ],
+  "instructions": [
+    "Prepare and measure all ingredients.",
+    "Combine the main ingredients in a large bowl.",
+    "Add seasonings, herbs, and dressing ingredients.",
+    "Toss or mix until evenly combined.",
+    "Taste, adjust seasoning, and serve chilled or at room temperature."
+  ],
+  "tags": [
+    "american",
+    "no cooking",
+    "quick",
+    "vegetarian"
+  ],
+  "cuisine": "american",
+  "cooking_type": "no cooking",
+  "meal_type": "main",
+  "difficulty": "easy",
+  "total_time_minutes": 10
+}

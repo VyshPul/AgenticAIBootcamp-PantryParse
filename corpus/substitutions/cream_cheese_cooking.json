@@ -1,0 +1,49 @@
+{
+  "id": "sub_cream_cheese_cooking",
+  "ingredient": "cream cheese",
+  "context": "cooking",
+  "substitutes": [
+    {
+      "name": "ricotta cheese",
+      "ratio": "1 cup cream cheese = 1 cup ricotta blended smooth",
+      "household_likelihood": "high",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use ricotta cheese when cream cheese is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "plain yogurt strained",
+      "ratio": "1 cup cream cheese = 1 cup thick strained yogurt",
+      "household_likelihood": "medium",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use plain yogurt strained when cream cheese is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "sour cream",
+      "ratio": "1 cup cream cheese = 1 cup sour cream in dips",
+      "household_likelihood": "low",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use sour cream when cream cheese is unavailable; adjust taste and texture as needed."
+    }
+  ]
+}

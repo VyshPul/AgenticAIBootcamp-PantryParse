@@ -1,0 +1,49 @@
+{
+  "id": "sub_lemon_juice_cooking",
+  "ingredient": "lemon juice",
+  "context": "cooking",
+  "substitutes": [
+    {
+      "name": "lime juice",
+      "ratio": "1 tablespoon lemon juice = 1 tablespoon lime juice",
+      "household_likelihood": "high",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use lime juice when lemon juice is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "vinegar",
+      "ratio": "1 tablespoon lemon juice = 1/2 to 1 tablespoon vinegar",
+      "household_likelihood": "medium",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use vinegar when lemon juice is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "citric acid solution",
+      "ratio": "1 tablespoon lemon juice = small pinch citric acid dissolved in water",
+      "household_likelihood": "low",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use citric acid solution when lemon juice is unavailable; adjust taste and texture as needed."
+    }
+  ]
+}

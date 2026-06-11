@@ -1,0 +1,49 @@
+{
+  "id": "sub_worcestershire_sauce_cooking",
+  "ingredient": "worcestershire sauce",
+  "context": "cooking",
+  "substitutes": [
+    {
+      "name": "soy sauce plus vinegar",
+      "ratio": "1 tablespoon worcestershire = 2 teaspoons soy sauce plus 1 teaspoon vinegar",
+      "household_likelihood": "high",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use soy sauce plus vinegar when worcestershire sauce is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "steak sauce",
+      "ratio": "1 tablespoon worcestershire = 1 tablespoon steak sauce",
+      "household_likelihood": "medium",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use steak sauce when worcestershire sauce is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "fish sauce",
+      "ratio": "1 tablespoon worcestershire = 1 teaspoon fish sauce plus water",
+      "household_likelihood": "low",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use fish sauce when worcestershire sauce is unavailable; adjust taste and texture as needed."
+    }
+  ]
+}

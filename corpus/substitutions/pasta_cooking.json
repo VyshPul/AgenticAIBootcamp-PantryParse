@@ -1,0 +1,49 @@
+{
+  "id": "sub_pasta_cooking",
+  "ingredient": "pasta",
+  "context": "cooking",
+  "substitutes": [
+    {
+      "name": "rice noodles",
+      "ratio": "1 cup pasta = 1 cup rice noodles",
+      "household_likelihood": "high",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use rice noodles when pasta is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "orzo",
+      "ratio": "1 cup pasta = 1 cup orzo",
+      "household_likelihood": "medium",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use orzo when pasta is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "zucchini noodles",
+      "ratio": "1 cup pasta = 1 cup zucchini noodles",
+      "household_likelihood": "low",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use zucchini noodles when pasta is unavailable; adjust taste and texture as needed."
+    }
+  ]
+}

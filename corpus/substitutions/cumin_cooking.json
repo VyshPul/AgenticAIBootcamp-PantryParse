@@ -1,0 +1,49 @@
+{
+  "id": "sub_cumin_cooking",
+  "ingredient": "cumin",
+  "context": "cooking",
+  "substitutes": [
+    {
+      "name": "ground coriander",
+      "ratio": "1 teaspoon cumin = 1 teaspoon ground coriander",
+      "household_likelihood": "high",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use ground coriander when cumin is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "caraway seeds",
+      "ratio": "1 teaspoon cumin = 1/2 teaspoon caraway",
+      "household_likelihood": "medium",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use caraway seeds when cumin is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "chili powder",
+      "ratio": "1 teaspoon cumin = 1 teaspoon chili powder in Mexican dishes",
+      "household_likelihood": "low",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use chili powder when cumin is unavailable; adjust taste and texture as needed."
+    }
+  ]
+}

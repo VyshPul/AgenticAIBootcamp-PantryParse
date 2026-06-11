@@ -1,0 +1,82 @@
+{
+  "id": "chicken_noodle_soup",
+  "title": "Chicken Noodle Soup",
+  "description": "Classic soup with chicken, noodles, carrots, and celery.",
+  "ingredients": [
+    {
+      "raw": "2 cups chicken",
+      "name": "chicken",
+      "quantity": 2,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "2 cups egg noodles",
+      "name": "egg noodles",
+      "quantity": 2,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup carrot",
+      "name": "carrot",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup celery",
+      "name": "celery",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup onion",
+      "name": "onion",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup garlic",
+      "name": "garlic",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup chicken broth",
+      "name": "chicken broth",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup parsley",
+      "name": "parsley",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    }
+  ],
+  "instructions": [
+    "Prepare and chop all ingredients.",
+    "Heat oil or fat in a pan over medium heat.",
+    "Cook aromatics until softened.",
+    "Add the remaining ingredients and seasonings.",
+    "Simmer or cook until tender and flavorful.",
+    "Taste, adjust seasoning, and serve warm."
+  ],
+  "tags": [
+    "american",
+    "cooking",
+    "family",
+    "protein"
+  ],
+  "cuisine": "american",
+  "cooking_type": "cooking",
+  "meal_type": "main",
+  "difficulty": "easy",
+  "total_time_minutes": 40
+}

@@ -1,0 +1,60 @@
+{
+  "id": "yogurt_parfait",
+  "title": "Yogurt Parfait",
+  "description": "Layered yogurt, fruit, oats, and honey.",
+  "ingredients": [
+    {
+      "raw": "2 cups plain yogurt",
+      "name": "plain yogurt",
+      "quantity": 2,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "2 cups berries",
+      "name": "berries",
+      "quantity": 2,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup oats",
+      "name": "oats",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "2 tablespoons honey",
+      "name": "honey",
+      "quantity": 2,
+      "unit": "tablespoon",
+      "optional": false
+    },
+    {
+      "raw": "1 teaspoon cinnamon",
+      "name": "cinnamon",
+      "quantity": 1,
+      "unit": "teaspoon",
+      "optional": false
+    }
+  ],
+  "instructions": [
+    "Prepare and measure all ingredients.",
+    "Combine the main ingredients in a large bowl.",
+    "Add seasonings, herbs, and dressing ingredients.",
+    "Toss or mix until evenly combined.",
+    "Taste, adjust seasoning, and serve chilled or at room temperature."
+  ],
+  "tags": [
+    "american",
+    "no cooking",
+    "quick",
+    "vegetarian"
+  ],
+  "cuisine": "american",
+  "cooking_type": "no cooking",
+  "meal_type": "main",
+  "difficulty": "easy",
+  "total_time_minutes": 10
+}

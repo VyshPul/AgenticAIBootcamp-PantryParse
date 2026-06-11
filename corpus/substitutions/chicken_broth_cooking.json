@@ -1,0 +1,49 @@
+{
+  "id": "sub_chicken_broth_cooking",
+  "ingredient": "chicken broth",
+  "context": "cooking",
+  "substitutes": [
+    {
+      "name": "vegetable broth",
+      "ratio": "1 cup chicken broth = 1 cup vegetable broth",
+      "household_likelihood": "high",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use vegetable broth when chicken broth is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "water plus bouillon",
+      "ratio": "1 cup chicken broth = 1 cup water plus bouillon",
+      "household_likelihood": "medium",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use water plus bouillon when chicken broth is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "water plus soy sauce",
+      "ratio": "1 cup chicken broth = 1 cup water plus 1 teaspoon soy sauce",
+      "household_likelihood": "low",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use water plus soy sauce when chicken broth is unavailable; adjust taste and texture as needed."
+    }
+  ]
+}

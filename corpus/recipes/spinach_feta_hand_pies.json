@@ -1,0 +1,75 @@
+{
+  "id": "spinach_feta_hand_pies",
+  "title": "Spinach Feta Hand Pies",
+  "description": "Baked pastry pockets filled with spinach and feta.",
+  "ingredients": [
+    {
+      "raw": "2 cups puff pastry",
+      "name": "puff pastry",
+      "quantity": 2,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "2 cups spinach",
+      "name": "spinach",
+      "quantity": 2,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup feta cheese",
+      "name": "feta cheese",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "2 large eggs",
+      "name": "egg",
+      "quantity": 2,
+      "unit": "large",
+      "optional": false
+    },
+    {
+      "raw": "1 cup onion",
+      "name": "onion",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup garlic",
+      "name": "garlic",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "2 tablespoons olive oil",
+      "name": "olive oil",
+      "quantity": 2,
+      "unit": "tablespoon",
+      "optional": false
+    }
+  ],
+  "instructions": [
+    "Preheat the oven and prepare the baking pan.",
+    "Combine dry ingredients in one bowl.",
+    "Combine wet ingredients in a separate bowl.",
+    "Mix wet and dry ingredients until just combined.",
+    "Bake until set and lightly browned.",
+    "Cool slightly before serving."
+  ],
+  "tags": [
+    "baking",
+    "family",
+    "mediterranean",
+    "vegetarian"
+  ],
+  "cuisine": "mediterranean",
+  "cooking_type": "baking",
+  "meal_type": "main",
+  "difficulty": "medium",
+  "total_time_minutes": 50
+}

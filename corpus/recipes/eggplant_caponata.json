@@ -1,0 +1,75 @@
+{
+  "id": "eggplant_caponata",
+  "title": "Eggplant Caponata",
+  "description": "Sweet and tangy eggplant with tomato and olives.",
+  "ingredients": [
+    {
+      "raw": "2 cups eggplant",
+      "name": "eggplant",
+      "quantity": 2,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "2 cups tomato",
+      "name": "tomato",
+      "quantity": 2,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup onion",
+      "name": "onion",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup olives",
+      "name": "olives",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup capers",
+      "name": "capers",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "2 tablespoons vinegar",
+      "name": "vinegar",
+      "quantity": 2,
+      "unit": "tablespoon",
+      "optional": false
+    },
+    {
+      "raw": "2 tablespoons olive oil",
+      "name": "olive oil",
+      "quantity": 2,
+      "unit": "tablespoon",
+      "optional": false
+    }
+  ],
+  "instructions": [
+    "Prepare and chop all ingredients.",
+    "Heat oil or fat in a pan over medium heat.",
+    "Cook aromatics until softened.",
+    "Add the remaining ingredients and seasonings.",
+    "Simmer or cook until tender and flavorful.",
+    "Taste, adjust seasoning, and serve warm."
+  ],
+  "tags": [
+    "cooking",
+    "family",
+    "italian",
+    "vegetarian"
+  ],
+  "cuisine": "italian",
+  "cooking_type": "cooking",
+  "meal_type": "main",
+  "difficulty": "easy",
+  "total_time_minutes": 40
+}

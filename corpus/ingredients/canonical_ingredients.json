@@ -1,0 +1,1026 @@
+{
+  "ingredients": [
+    {
+      "name": "agave nectar",
+      "aliases": []
+    },
+    {
+      "name": "all-purpose flour",
+      "aliases": [
+        "all purpose flour",
+        "ap flour",
+        "flour",
+        "plain flour"
+      ]
+    },
+    {
+      "name": "almond butter",
+      "aliases": []
+    },
+    {
+      "name": "almonds",
+      "aliases": []
+    },
+    {
+      "name": "apple",
+      "aliases": []
+    },
+    {
+      "name": "arborio rice",
+      "aliases": []
+    },
+    {
+      "name": "arrowroot powder",
+      "aliases": []
+    },
+    {
+      "name": "avocado",
+      "aliases": []
+    },
+    {
+      "name": "baking powder",
+      "aliases": []
+    },
+    {
+      "name": "baking soda",
+      "aliases": []
+    },
+    {
+      "name": "baking soda plus cream of tartar",
+      "aliases": []
+    },
+    {
+      "name": "baking soda plus lemon juice",
+      "aliases": []
+    },
+    {
+      "name": "baking soda plus vinegar",
+      "aliases": []
+    },
+    {
+      "name": "balsamic vinegar",
+      "aliases": []
+    },
+    {
+      "name": "banana",
+      "aliases": []
+    },
+    {
+      "name": "barbecue sauce",
+      "aliases": []
+    },
+    {
+      "name": "basil",
+      "aliases": []
+    },
+    {
+      "name": "basil pesto",
+      "aliases": []
+    },
+    {
+      "name": "basmati rice",
+      "aliases": []
+    },
+    {
+      "name": "bay leaf",
+      "aliases": []
+    },
+    {
+      "name": "bell pepper",
+      "aliases": [
+        "bell peppers",
+        "capsicum",
+        "sweet pepper"
+      ]
+    },
+    {
+      "name": "berries",
+      "aliases": []
+    },
+    {
+      "name": "black beans",
+      "aliases": []
+    },
+    {
+      "name": "black pepper",
+      "aliases": []
+    },
+    {
+      "name": "blueberries",
+      "aliases": []
+    },
+    {
+      "name": "bread",
+      "aliases": []
+    },
+    {
+      "name": "breadcrumbs",
+      "aliases": []
+    },
+    {
+      "name": "brown lentils",
+      "aliases": []
+    },
+    {
+      "name": "brown sugar",
+      "aliases": []
+    },
+    {
+      "name": "burger buns",
+      "aliases": []
+    },
+    {
+      "name": "butter",
+      "aliases": []
+    },
+    {
+      "name": "buttermilk",
+      "aliases": []
+    },
+    {
+      "name": "cabbage",
+      "aliases": []
+    },
+    {
+      "name": "cake flour",
+      "aliases": []
+    },
+    {
+      "name": "canned tomatoes",
+      "aliases": []
+    },
+    {
+      "name": "canned tomatoes reduced",
+      "aliases": []
+    },
+    {
+      "name": "canned tuna",
+      "aliases": []
+    },
+    {
+      "name": "canola oil",
+      "aliases": []
+    },
+    {
+      "name": "capers",
+      "aliases": []
+    },
+    {
+      "name": "caraway seeds",
+      "aliases": []
+    },
+    {
+      "name": "cardamom",
+      "aliases": []
+    },
+    {
+      "name": "carrot",
+      "aliases": []
+    },
+    {
+      "name": "carrot plus celery",
+      "aliases": []
+    },
+    {
+      "name": "cauliflower",
+      "aliases": []
+    },
+    {
+      "name": "cayenne",
+      "aliases": []
+    },
+    {
+      "name": "cayenne plus paprika",
+      "aliases": []
+    },
+    {
+      "name": "celery",
+      "aliases": []
+    },
+    {
+      "name": "cheddar cheese",
+      "aliases": []
+    },
+    {
+      "name": "cherry tomato",
+      "aliases": []
+    },
+    {
+      "name": "chicken",
+      "aliases": []
+    },
+    {
+      "name": "chicken broth",
+      "aliases": []
+    },
+    {
+      "name": "chickpeas",
+      "aliases": [
+        "canned chickpeas",
+        "chana",
+        "garbanzo",
+        "garbanzo beans"
+      ]
+    },
+    {
+      "name": "chili powder",
+      "aliases": []
+    },
+    {
+      "name": "chocolate chips",
+      "aliases": []
+    },
+    {
+      "name": "cilantro",
+      "aliases": []
+    },
+    {
+      "name": "cinnamon",
+      "aliases": []
+    },
+    {
+      "name": "citric acid solution",
+      "aliases": []
+    },
+    {
+      "name": "coconut aminos",
+      "aliases": []
+    },
+    {
+      "name": "coconut milk",
+      "aliases": []
+    },
+    {
+      "name": "coconut oil",
+      "aliases": []
+    },
+    {
+      "name": "coconut sugar",
+      "aliases": []
+    },
+    {
+      "name": "colby cheese",
+      "aliases": []
+    },
+    {
+      "name": "cooked chicken",
+      "aliases": []
+    },
+    {
+      "name": "cooked pasta",
+      "aliases": [
+        "leftover pasta",
+        "pasta"
+      ]
+    },
+    {
+      "name": "cooked rice",
+      "aliases": [
+        "leftover rice",
+        "rice"
+      ]
+    },
+    {
+      "name": "coriander powder",
+      "aliases": []
+    },
+    {
+      "name": "corn",
+      "aliases": []
+    },
+    {
+      "name": "cornmeal",
+      "aliases": []
+    },
+    {
+      "name": "cornstarch",
+      "aliases": []
+    },
+    {
+      "name": "cotija cheese",
+      "aliases": []
+    },
+    {
+      "name": "couscous",
+      "aliases": []
+    },
+    {
+      "name": "crackers",
+      "aliases": []
+    },
+    {
+      "name": "cream cheese",
+      "aliases": []
+    },
+    {
+      "name": "cream cheese thinned with milk",
+      "aliases": []
+    },
+    {
+      "name": "crushed crackers",
+      "aliases": []
+    },
+    {
+      "name": "crushed tomatoes",
+      "aliases": []
+    },
+    {
+      "name": "cucumber",
+      "aliases": []
+    },
+    {
+      "name": "cumin",
+      "aliases": []
+    },
+    {
+      "name": "curry leaves",
+      "aliases": []
+    },
+    {
+      "name": "dill",
+      "aliases": []
+    },
+    {
+      "name": "egg",
+      "aliases": [
+        "eggs",
+        "large egg",
+        "large eggs"
+      ]
+    },
+    {
+      "name": "egg noodles",
+      "aliases": []
+    },
+    {
+      "name": "eggplant",
+      "aliases": []
+    },
+    {
+      "name": "evaporated milk",
+      "aliases": []
+    },
+    {
+      "name": "evaporated milk diluted with water",
+      "aliases": []
+    },
+    {
+      "name": "feta cheese",
+      "aliases": []
+    },
+    {
+      "name": "firm tofu",
+      "aliases": []
+    },
+    {
+      "name": "fish sauce",
+      "aliases": []
+    },
+    {
+      "name": "fresh tomatoes",
+      "aliases": []
+    },
+    {
+      "name": "galangal",
+      "aliases": []
+    },
+    {
+      "name": "garam masala",
+      "aliases": []
+    },
+    {
+      "name": "garlic",
+      "aliases": []
+    },
+    {
+      "name": "garlic powder",
+      "aliases": []
+    },
+    {
+      "name": "ghee",
+      "aliases": []
+    },
+    {
+      "name": "ginger",
+      "aliases": []
+    },
+    {
+      "name": "ginger paste",
+      "aliases": []
+    },
+    {
+      "name": "gluten-free flour blend",
+      "aliases": []
+    },
+    {
+      "name": "goat cheese",
+      "aliases": []
+    },
+    {
+      "name": "greek yogurt",
+      "aliases": []
+    },
+    {
+      "name": "ground beef",
+      "aliases": []
+    },
+    {
+      "name": "ground coriander",
+      "aliases": []
+    },
+    {
+      "name": "ground ginger",
+      "aliases": []
+    },
+    {
+      "name": "ground lamb",
+      "aliases": []
+    },
+    {
+      "name": "ground meat",
+      "aliases": [
+        "ground beef",
+        "ground chicken",
+        "ground lamb"
+      ]
+    },
+    {
+      "name": "ground turkey",
+      "aliases": []
+    },
+    {
+      "name": "half-and-half",
+      "aliases": []
+    },
+    {
+      "name": "halloumi cheese",
+      "aliases": []
+    },
+    {
+      "name": "heavy cream",
+      "aliases": []
+    },
+    {
+      "name": "honey",
+      "aliases": []
+    },
+    {
+      "name": "horseradish",
+      "aliases": []
+    },
+    {
+      "name": "italian sausage",
+      "aliases": []
+    },
+    {
+      "name": "italian seasoning",
+      "aliases": []
+    },
+    {
+      "name": "jalapeno",
+      "aliases": []
+    },
+    {
+      "name": "ketchup",
+      "aliases": []
+    },
+    {
+      "name": "kidney beans",
+      "aliases": []
+    },
+    {
+      "name": "leek",
+      "aliases": []
+    },
+    {
+      "name": "lemon juice",
+      "aliases": []
+    },
+    {
+      "name": "lemon zest",
+      "aliases": []
+    },
+    {
+      "name": "lentils",
+      "aliases": []
+    },
+    {
+      "name": "lettuce",
+      "aliases": []
+    },
+    {
+      "name": "lime juice",
+      "aliases": []
+    },
+    {
+      "name": "macaroni",
+      "aliases": []
+    },
+    {
+      "name": "mango",
+      "aliases": []
+    },
+    {
+      "name": "maple syrup",
+      "aliases": []
+    },
+    {
+      "name": "margarine",
+      "aliases": []
+    },
+    {
+      "name": "marjoram",
+      "aliases": []
+    },
+    {
+      "name": "mashed avocado",
+      "aliases": []
+    },
+    {
+      "name": "mashed banana",
+      "aliases": []
+    },
+    {
+      "name": "mayonnaise",
+      "aliases": []
+    },
+    {
+      "name": "melted butter",
+      "aliases": []
+    },
+    {
+      "name": "milk",
+      "aliases": [
+        "2% milk",
+        "low-fat milk",
+        "whole milk"
+      ]
+    },
+    {
+      "name": "milk plus butter",
+      "aliases": []
+    },
+    {
+      "name": "milk plus cream",
+      "aliases": []
+    },
+    {
+      "name": "milk plus lemon juice",
+      "aliases": []
+    },
+    {
+      "name": "mint",
+      "aliases": []
+    },
+    {
+      "name": "mixed vegetables",
+      "aliases": []
+    },
+    {
+      "name": "monterey jack cheese",
+      "aliases": []
+    },
+    {
+      "name": "mozzarella cheese",
+      "aliases": []
+    },
+    {
+      "name": "mushrooms",
+      "aliases": []
+    },
+    {
+      "name": "mustard",
+      "aliases": []
+    },
+    {
+      "name": "mustard powder",
+      "aliases": []
+    },
+    {
+      "name": "mustard seeds",
+      "aliases": []
+    },
+    {
+      "name": "oats",
+      "aliases": []
+    },
+    {
+      "name": "olive oil",
+      "aliases": []
+    },
+    {
+      "name": "olives",
+      "aliases": []
+    },
+    {
+      "name": "onion",
+      "aliases": []
+    },
+    {
+      "name": "onion powder",
+      "aliases": []
+    },
+    {
+      "name": "orange juice",
+      "aliases": []
+    },
+    {
+      "name": "orange juice plus vinegar",
+      "aliases": []
+    },
+    {
+      "name": "oregano",
+      "aliases": []
+    },
+    {
+      "name": "orzo",
+      "aliases": []
+    },
+    {
+      "name": "paneer",
+      "aliases": []
+    },
+    {
+      "name": "panko",
+      "aliases": []
+    },
+    {
+      "name": "paprika",
+      "aliases": []
+    },
+    {
+      "name": "paprika plus cumin",
+      "aliases": []
+    },
+    {
+      "name": "parmesan cheese",
+      "aliases": []
+    },
+    {
+      "name": "parsley",
+      "aliases": []
+    },
+    {
+      "name": "pasta",
+      "aliases": []
+    },
+    {
+      "name": "peanut butter",
+      "aliases": []
+    },
+    {
+      "name": "peanuts",
+      "aliases": []
+    },
+    {
+      "name": "peas",
+      "aliases": []
+    },
+    {
+      "name": "pinto beans",
+      "aliases": []
+    },
+    {
+      "name": "pizza dough",
+      "aliases": []
+    },
+    {
+      "name": "plain yogurt",
+      "aliases": [
+        "greek yogurt",
+        "plain greek yogurt",
+        "yogurt"
+      ]
+    },
+    {
+      "name": "plain yogurt strained",
+      "aliases": []
+    },
+    {
+      "name": "plain yogurt thinned with water",
+      "aliases": []
+    },
+    {
+      "name": "polenta",
+      "aliases": []
+    },
+    {
+      "name": "potassium bicarbonate",
+      "aliases": []
+    },
+    {
+      "name": "potato",
+      "aliases": []
+    },
+    {
+      "name": "potato starch",
+      "aliases": []
+    },
+    {
+      "name": "provolone cheese",
+      "aliases": []
+    },
+    {
+      "name": "puff pastry",
+      "aliases": []
+    },
+    {
+      "name": "queso fresco",
+      "aliases": []
+    },
+    {
+      "name": "quinoa",
+      "aliases": []
+    },
+    {
+      "name": "red onion",
+      "aliases": [
+        "onion",
+        "red onions"
+      ]
+    },
+    {
+      "name": "rice",
+      "aliases": []
+    },
+    {
+      "name": "rice noodles",
+      "aliases": []
+    },
+    {
+      "name": "ricotta cheese",
+      "aliases": []
+    },
+    {
+      "name": "ricotta salata",
+      "aliases": []
+    },
+    {
+      "name": "roasted red pepper",
+      "aliases": []
+    },
+    {
+      "name": "rosemary",
+      "aliases": []
+    },
+    {
+      "name": "salami",
+      "aliases": []
+    },
+    {
+      "name": "salmon",
+      "aliases": []
+    },
+    {
+      "name": "salt",
+      "aliases": []
+    },
+    {
+      "name": "self-rising flour",
+      "aliases": []
+    },
+    {
+      "name": "self-rising flour adjustment",
+      "aliases": []
+    },
+    {
+      "name": "sesame oil plus yogurt",
+      "aliases": []
+    },
+    {
+      "name": "sesame seeds",
+      "aliases": []
+    },
+    {
+      "name": "shallot",
+      "aliases": []
+    },
+    {
+      "name": "shrimp",
+      "aliases": []
+    },
+    {
+      "name": "smoked paprika",
+      "aliases": []
+    },
+    {
+      "name": "sour cream",
+      "aliases": []
+    },
+    {
+      "name": "sourdough starter",
+      "aliases": []
+    },
+    {
+      "name": "soy sauce",
+      "aliases": []
+    },
+    {
+      "name": "soy sauce plus vinegar",
+      "aliases": []
+    },
+    {
+      "name": "spinach",
+      "aliases": []
+    },
+    {
+      "name": "sprouted mung beans",
+      "aliases": []
+    },
+    {
+      "name": "steak",
+      "aliases": []
+    },
+    {
+      "name": "steak sauce",
+      "aliases": []
+    },
+    {
+      "name": "sugar",
+      "aliases": []
+    },
+    {
+      "name": "sugar syrup",
+      "aliases": []
+    },
+    {
+      "name": "sunflower seed butter",
+      "aliases": []
+    },
+    {
+      "name": "sweetened condensed milk",
+      "aliases": []
+    },
+    {
+      "name": "taco seasoning",
+      "aliases": []
+    },
+    {
+      "name": "tahini",
+      "aliases": []
+    },
+    {
+      "name": "tamari",
+      "aliases": []
+    },
+    {
+      "name": "thyme",
+      "aliases": []
+    },
+    {
+      "name": "tomato",
+      "aliases": [
+        "fresh tomato",
+        "fresh tomatoes",
+        "tomatoes"
+      ]
+    },
+    {
+      "name": "tomato paste",
+      "aliases": []
+    },
+    {
+      "name": "tomato paste plus water",
+      "aliases": []
+    },
+    {
+      "name": "tomato sauce",
+      "aliases": []
+    },
+    {
+      "name": "tomato sauce reduced",
+      "aliases": []
+    },
+    {
+      "name": "tortilla",
+      "aliases": []
+    },
+    {
+      "name": "tortilla chips",
+      "aliases": []
+    },
+    {
+      "name": "tostada shells",
+      "aliases": []
+    },
+    {
+      "name": "turmeric",
+      "aliases": []
+    },
+    {
+      "name": "unsalted butter",
+      "aliases": [
+        "butter",
+        "room temperature butter",
+        "softened butter"
+      ]
+    },
+    {
+      "name": "unsweetened applesauce",
+      "aliases": []
+    },
+    {
+      "name": "unsweetened cocoa powder",
+      "aliases": [
+        "baking cocoa",
+        "cocoa powder",
+        "unsweetened cocoa"
+      ]
+    },
+    {
+      "name": "vanilla extract",
+      "aliases": [
+        "pure vanilla extract",
+        "vanilla"
+      ]
+    },
+    {
+      "name": "vegetable broth",
+      "aliases": []
+    },
+    {
+      "name": "vegetable oil",
+      "aliases": [
+        "canola oil",
+        "neutral oil",
+        "oil"
+      ]
+    },
+    {
+      "name": "vinegar",
+      "aliases": []
+    },
+    {
+      "name": "water",
+      "aliases": []
+    },
+    {
+      "name": "water plus bouillon",
+      "aliases": []
+    },
+    {
+      "name": "water plus butter",
+      "aliases": []
+    },
+    {
+      "name": "water plus herbs",
+      "aliases": []
+    },
+    {
+      "name": "water plus soy sauce",
+      "aliases": []
+    },
+    {
+      "name": "white beans",
+      "aliases": []
+    },
+    {
+      "name": "white fish",
+      "aliases": [
+        "cod",
+        "fish fillet",
+        "tilapia"
+      ]
+    },
+    {
+      "name": "white sugar",
+      "aliases": []
+    },
+    {
+      "name": "white sugar plus molasses",
+      "aliases": []
+    },
+    {
+      "name": "white wine vinegar",
+      "aliases": []
+    },
+    {
+      "name": "whole wheat flour",
+      "aliases": []
+    },
+    {
+      "name": "worcestershire sauce",
+      "aliases": []
+    },
+    {
+      "name": "yeast",
+      "aliases": []
+    },
+    {
+      "name": "yellow lentils",
+      "aliases": []
+    },
+    {
+      "name": "ziti pasta",
+      "aliases": []
+    },
+    {
+      "name": "zucchini",
+      "aliases": []
+    },
+    {
+      "name": "zucchini noodles",
+      "aliases": []
+    }
+  ]
+}

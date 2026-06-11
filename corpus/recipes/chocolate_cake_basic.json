@@ -1,0 +1,89 @@
+{
+  "id": "chocolate_cake_basic",
+  "title": "Basic Chocolate Cake",
+  "description": "Moist chocolate cake made with cocoa, milk, eggs, and oil.",
+  "ingredients": [
+    {
+      "raw": "1 cup all-purpose flour",
+      "name": "all-purpose flour",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup sugar",
+      "name": "sugar",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup unsweetened cocoa powder",
+      "name": "unsweetened cocoa powder",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "2 large eggs",
+      "name": "egg",
+      "quantity": 2,
+      "unit": "large",
+      "optional": false
+    },
+    {
+      "raw": "1 cup milk",
+      "name": "milk",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "2 tablespoons vegetable oil",
+      "name": "vegetable oil",
+      "quantity": 2,
+      "unit": "tablespoon",
+      "optional": false
+    },
+    {
+      "raw": "1 cup baking powder",
+      "name": "baking powder",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup baking soda",
+      "name": "baking soda",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup vanilla extract",
+      "name": "vanilla extract",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    }
+  ],
+  "instructions": [
+    "Preheat the oven and prepare the baking pan.",
+    "Combine dry ingredients in one bowl.",
+    "Combine wet ingredients in a separate bowl.",
+    "Mix wet and dry ingredients until just combined.",
+    "Bake until set and lightly browned.",
+    "Cool slightly before serving."
+  ],
+  "tags": [
+    "american",
+    "baking",
+    "family",
+    "vegetarian"
+  ],
+  "cuisine": "american",
+  "cooking_type": "baking",
+  "meal_type": "dessert",
+  "difficulty": "medium",
+  "total_time_minutes": 60
+}

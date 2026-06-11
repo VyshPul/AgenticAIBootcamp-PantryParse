@@ -1,0 +1,75 @@
+{
+  "id": "naan_bread",
+  "title": "Naan Bread",
+  "description": "Soft oven-baked flatbread made with yogurt and flour.",
+  "ingredients": [
+    {
+      "raw": "1 cup all-purpose flour",
+      "name": "all-purpose flour",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "2 cups plain yogurt",
+      "name": "plain yogurt",
+      "quantity": 2,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup baking powder",
+      "name": "baking powder",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup sugar",
+      "name": "sugar",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 teaspoon salt",
+      "name": "salt",
+      "quantity": 1,
+      "unit": "teaspoon",
+      "optional": false
+    },
+    {
+      "raw": "2 tablespoons vegetable oil",
+      "name": "vegetable oil",
+      "quantity": 2,
+      "unit": "tablespoon",
+      "optional": false
+    },
+    {
+      "raw": "1 cup water",
+      "name": "water",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    }
+  ],
+  "instructions": [
+    "Preheat the oven and prepare the baking pan.",
+    "Combine dry ingredients in one bowl.",
+    "Combine wet ingredients in a separate bowl.",
+    "Mix wet and dry ingredients until just combined.",
+    "Bake until set and lightly browned.",
+    "Cool slightly before serving."
+  ],
+  "tags": [
+    "baking",
+    "family",
+    "indian",
+    "vegetarian"
+  ],
+  "cuisine": "indian",
+  "cooking_type": "baking",
+  "meal_type": "dessert",
+  "difficulty": "medium",
+  "total_time_minutes": 75
+}

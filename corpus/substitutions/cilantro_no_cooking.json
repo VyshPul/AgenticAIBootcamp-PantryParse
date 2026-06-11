@@ -1,0 +1,49 @@
+{
+  "id": "sub_cilantro_no_cooking",
+  "ingredient": "cilantro",
+  "context": "no cooking",
+  "substitutes": [
+    {
+      "name": "parsley",
+      "ratio": "1 tablespoon cilantro = 1 tablespoon parsley",
+      "household_likelihood": "high",
+      "best_for": [
+        "no cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use parsley when cilantro is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "mint",
+      "ratio": "1 tablespoon cilantro = 1 tablespoon mint in salads",
+      "household_likelihood": "medium",
+      "best_for": [
+        "no cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use mint when cilantro is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "basil",
+      "ratio": "1 tablespoon cilantro = 1 tablespoon basil",
+      "household_likelihood": "low",
+      "best_for": [
+        "no cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use basil when cilantro is unavailable; adjust taste and texture as needed."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "sub_chickpeas_cooking",
+  "ingredient": "chickpeas",
+  "context": "cooking",
+  "substitutes": [
+    {
+      "name": "white beans",
+      "ratio": "1 cup chickpeas = 1 cup white beans",
+      "household_likelihood": "high",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use white beans when chickpeas is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "black beans",
+      "ratio": "1 cup chickpeas = 1 cup black beans",
+      "household_likelihood": "medium",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use black beans when chickpeas is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "lentils",
+      "ratio": "1 cup chickpeas = 1 cup cooked lentils",
+      "household_likelihood": "low",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use lentils when chickpeas is unavailable; adjust taste and texture as needed."
+    }
+  ]
+}

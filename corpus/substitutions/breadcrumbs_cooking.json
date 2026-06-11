@@ -1,0 +1,49 @@
+{
+  "id": "sub_breadcrumbs_cooking",
+  "ingredient": "breadcrumbs",
+  "context": "cooking",
+  "substitutes": [
+    {
+      "name": "crushed crackers",
+      "ratio": "1 cup breadcrumbs = 1 cup crushed crackers",
+      "household_likelihood": "high",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use crushed crackers when breadcrumbs is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "oats",
+      "ratio": "1 cup breadcrumbs = 1 cup quick oats for binding",
+      "household_likelihood": "medium",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use oats when breadcrumbs is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "panko",
+      "ratio": "1 cup breadcrumbs = 1 cup panko",
+      "household_likelihood": "low",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use panko when breadcrumbs is unavailable; adjust taste and texture as needed."
+    }
+  ]
+}

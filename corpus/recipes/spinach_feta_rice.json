@@ -1,0 +1,82 @@
+{
+  "id": "spinach_feta_rice",
+  "title": "Spinach Feta Rice",
+  "description": "Rice cooked with spinach, feta, lemon, and dill.",
+  "ingredients": [
+    {
+      "raw": "1 cup rice",
+      "name": "rice",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "2 cups spinach",
+      "name": "spinach",
+      "quantity": 2,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup feta cheese",
+      "name": "feta cheese",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup onion",
+      "name": "onion",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup garlic",
+      "name": "garlic",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "2 tablespoons lemon juice",
+      "name": "lemon juice",
+      "quantity": 2,
+      "unit": "tablespoon",
+      "optional": false
+    },
+    {
+      "raw": "1 cup dill",
+      "name": "dill",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "2 tablespoons olive oil",
+      "name": "olive oil",
+      "quantity": 2,
+      "unit": "tablespoon",
+      "optional": false
+    }
+  ],
+  "instructions": [
+    "Prepare and chop all ingredients.",
+    "Heat oil or fat in a pan over medium heat.",
+    "Cook aromatics until softened.",
+    "Add the remaining ingredients and seasonings.",
+    "Simmer or cook until tender and flavorful.",
+    "Taste, adjust seasoning, and serve warm."
+  ],
+  "tags": [
+    "cooking",
+    "mediterranean",
+    "quick",
+    "vegetarian"
+  ],
+  "cuisine": "mediterranean",
+  "cooking_type": "cooking",
+  "meal_type": "main",
+  "difficulty": "easy",
+  "total_time_minutes": 30
+}

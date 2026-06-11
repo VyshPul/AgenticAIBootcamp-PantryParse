@@ -1,0 +1,49 @@
+{
+  "id": "sub_egg_baking",
+  "ingredient": "egg",
+  "context": "baking",
+  "substitutes": [
+    {
+      "name": "unsweetened applesauce",
+      "ratio": "1 egg = 1/4 cup unsweetened applesauce",
+      "household_likelihood": "high",
+      "best_for": [
+        "baking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use unsweetened applesauce when egg is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "plain yogurt",
+      "ratio": "1 egg = 1/4 cup plain yogurt",
+      "household_likelihood": "medium",
+      "best_for": [
+        "baking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use plain yogurt when egg is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "mashed banana",
+      "ratio": "1 egg = 1/4 cup mashed banana",
+      "household_likelihood": "low",
+      "best_for": [
+        "baking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use mashed banana when egg is unavailable; adjust taste and texture as needed."
+    }
+  ]
+}

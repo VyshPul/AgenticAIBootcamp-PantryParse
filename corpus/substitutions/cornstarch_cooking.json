@@ -1,0 +1,49 @@
+{
+  "id": "sub_cornstarch_cooking",
+  "ingredient": "cornstarch",
+  "context": "cooking",
+  "substitutes": [
+    {
+      "name": "all-purpose flour",
+      "ratio": "1 tablespoon cornstarch = 2 tablespoons flour",
+      "household_likelihood": "high",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use all-purpose flour when cornstarch is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "arrowroot powder",
+      "ratio": "1 tablespoon cornstarch = 1 tablespoon arrowroot",
+      "household_likelihood": "medium",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use arrowroot powder when cornstarch is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "potato starch",
+      "ratio": "1 tablespoon cornstarch = 1 tablespoon potato starch",
+      "household_likelihood": "low",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use potato starch when cornstarch is unavailable; adjust taste and texture as needed."
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "baked_chicken_taquitos",
+  "title": "Baked Chicken Taquitos",
+  "description": "Rolled tortillas filled with chicken and cheese.",
+  "ingredients": [
+    {
+      "raw": "2 cups tortilla",
+      "name": "tortilla",
+      "quantity": 2,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "2 cups chicken",
+      "name": "chicken",
+      "quantity": 2,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup cheddar cheese",
+      "name": "cheddar cheese",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup cream cheese",
+      "name": "cream cheese",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 teaspoon chili powder",
+      "name": "chili powder",
+      "quantity": 1,
+      "unit": "teaspoon",
+      "optional": false
+    },
+    {
+      "raw": "1 teaspoon cumin",
+      "name": "cumin",
+      "quantity": 1,
+      "unit": "teaspoon",
+      "optional": false
+    },
+    {
+      "raw": "2 tablespoons lime juice",
+      "name": "lime juice",
+      "quantity": 2,
+      "unit": "tablespoon",
+      "optional": false
+    }
+  ],
+  "instructions": [
+    "Preheat the oven and prepare the baking pan.",
+    "Combine dry ingredients in one bowl.",
+    "Combine wet ingredients in a separate bowl.",
+    "Mix wet and dry ingredients until just combined.",
+    "Bake until set and lightly browned.",
+    "Cool slightly before serving."
+  ],
+  "tags": [
+    "baking",
+    "family",
+    "mexican",
+    "protein"
+  ],
+  "cuisine": "mexican",
+  "cooking_type": "baking",
+  "meal_type": "main",
+  "difficulty": "easy",
+  "total_time_minutes": 35
+}

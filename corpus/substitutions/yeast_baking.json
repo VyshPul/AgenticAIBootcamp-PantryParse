@@ -1,0 +1,49 @@
+{
+  "id": "sub_yeast_baking",
+  "ingredient": "yeast",
+  "context": "baking",
+  "substitutes": [
+    {
+      "name": "baking powder",
+      "ratio": "Yeast cannot be directly replaced, but use baking powder for quick breads",
+      "household_likelihood": "high",
+      "best_for": [
+        "baking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use baking powder when yeast is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "sourdough starter",
+      "ratio": "Use sourdough starter with recipe adjustments",
+      "household_likelihood": "medium",
+      "best_for": [
+        "baking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use sourdough starter when yeast is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "self-rising flour",
+      "ratio": "Use self-rising flour for biscuit-style recipes",
+      "household_likelihood": "low",
+      "best_for": [
+        "baking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use self-rising flour when yeast is unavailable; adjust taste and texture as needed."
+    }
+  ]
+}

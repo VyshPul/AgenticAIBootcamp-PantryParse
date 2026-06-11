@@ -1,0 +1,49 @@
+{
+  "id": "sub_baking_powder_baking",
+  "ingredient": "baking powder",
+  "context": "baking",
+  "substitutes": [
+    {
+      "name": "baking soda plus lemon juice",
+      "ratio": "1 teaspoon baking powder = 1/4 teaspoon baking soda plus 1/2 teaspoon lemon juice",
+      "household_likelihood": "high",
+      "best_for": [
+        "baking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use baking soda plus lemon juice when baking powder is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "baking soda plus vinegar",
+      "ratio": "1 teaspoon baking powder = 1/4 teaspoon baking soda plus 1/2 teaspoon vinegar",
+      "household_likelihood": "medium",
+      "best_for": [
+        "baking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use baking soda plus vinegar when baking powder is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "baking soda plus cream of tartar",
+      "ratio": "1 teaspoon baking powder = 1/4 teaspoon baking soda plus 1/2 teaspoon cream of tartar",
+      "household_likelihood": "low",
+      "best_for": [
+        "baking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use baking soda plus cream of tartar when baking powder is unavailable; adjust taste and texture as needed."
+    }
+  ]
+}

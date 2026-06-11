@@ -1,0 +1,75 @@
+{
+  "id": "breakfast_migas",
+  "title": "Breakfast Migas",
+  "description": "Eggs scrambled with tortilla strips, tomato, and cheese.",
+  "ingredients": [
+    {
+      "raw": "2 large eggs",
+      "name": "egg",
+      "quantity": 2,
+      "unit": "large",
+      "optional": false
+    },
+    {
+      "raw": "2 cups tortilla chips",
+      "name": "tortilla chips",
+      "quantity": 2,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup tomato",
+      "name": "tomato",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup onion",
+      "name": "onion",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup jalapeno",
+      "name": "jalapeno",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup cheddar cheese",
+      "name": "cheddar cheese",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup cilantro",
+      "name": "cilantro",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    }
+  ],
+  "instructions": [
+    "Prepare and chop all ingredients.",
+    "Heat oil or fat in a pan over medium heat.",
+    "Cook aromatics until softened.",
+    "Add the remaining ingredients and seasonings.",
+    "Simmer or cook until tender and flavorful.",
+    "Taste, adjust seasoning, and serve warm."
+  ],
+  "tags": [
+    "cooking",
+    "mexican",
+    "quick",
+    "vegetarian"
+  ],
+  "cuisine": "mexican",
+  "cooking_type": "cooking",
+  "meal_type": "main",
+  "difficulty": "easy",
+  "total_time_minutes": 20
+}

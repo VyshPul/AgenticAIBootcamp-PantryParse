@@ -1,0 +1,49 @@
+{
+  "id": "sub_all_purpose_flour_baking",
+  "ingredient": "all-purpose flour",
+  "context": "baking",
+  "substitutes": [
+    {
+      "name": "whole wheat flour",
+      "ratio": "1 cup all-purpose flour = 1 cup whole wheat flour for sturdy baked goods",
+      "household_likelihood": "high",
+      "best_for": [
+        "baking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use whole wheat flour when all-purpose flour is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "cake flour",
+      "ratio": "1 cup all-purpose flour = 1 cup plus 2 tablespoons cake flour",
+      "household_likelihood": "medium",
+      "best_for": [
+        "baking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use cake flour when all-purpose flour is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "gluten-free flour blend",
+      "ratio": "1 cup all-purpose flour = 1 cup 1:1 gluten-free flour blend",
+      "household_likelihood": "low",
+      "best_for": [
+        "baking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use gluten-free flour blend when all-purpose flour is unavailable; adjust taste and texture as needed."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "sub_butter_baking",
+  "ingredient": "unsalted butter",
+  "context": "baking",
+  "substitutes": [
+    {
+      "name": "vegetable oil",
+      "ratio": "1 cup butter = 3/4 cup vegetable oil",
+      "household_likelihood": "high",
+      "best_for": [
+        "baking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use vegetable oil when unsalted butter is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "margarine",
+      "ratio": "1 cup butter = 1 cup margarine",
+      "household_likelihood": "medium",
+      "best_for": [
+        "baking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use margarine when unsalted butter is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "coconut oil",
+      "ratio": "1 cup butter = 1 cup coconut oil",
+      "household_likelihood": "low",
+      "best_for": [
+        "baking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use coconut oil when unsalted butter is unavailable; adjust taste and texture as needed."
+    }
+  ]
+}

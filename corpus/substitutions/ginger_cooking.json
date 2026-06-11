@@ -1,0 +1,49 @@
+{
+  "id": "sub_ginger_cooking",
+  "ingredient": "ginger",
+  "context": "cooking",
+  "substitutes": [
+    {
+      "name": "ground ginger",
+      "ratio": "1 tablespoon fresh ginger = 1/4 teaspoon ground ginger",
+      "household_likelihood": "high",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use ground ginger when ginger is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "galangal",
+      "ratio": "1 tablespoon ginger = 1 tablespoon galangal",
+      "household_likelihood": "medium",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use galangal when ginger is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "ginger paste",
+      "ratio": "1 tablespoon fresh ginger = 1 tablespoon ginger paste",
+      "household_likelihood": "low",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use ginger paste when ginger is unavailable; adjust taste and texture as needed."
+    }
+  ]
+}

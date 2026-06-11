@@ -1,0 +1,75 @@
+{
+  "id": "mexican_rice",
+  "title": "Mexican Rice",
+  "description": "Tomato-seasoned rice with onion, garlic, and cumin.",
+  "ingredients": [
+    {
+      "raw": "1 cup rice",
+      "name": "rice",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "2 cups tomato sauce",
+      "name": "tomato sauce",
+      "quantity": 2,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup onion",
+      "name": "onion",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup garlic",
+      "name": "garlic",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 teaspoon cumin",
+      "name": "cumin",
+      "quantity": 1,
+      "unit": "teaspoon",
+      "optional": false
+    },
+    {
+      "raw": "1 cup vegetable broth",
+      "name": "vegetable broth",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "2 tablespoons vegetable oil",
+      "name": "vegetable oil",
+      "quantity": 2,
+      "unit": "tablespoon",
+      "optional": false
+    }
+  ],
+  "instructions": [
+    "Prepare and chop all ingredients.",
+    "Heat oil or fat in a pan over medium heat.",
+    "Cook aromatics until softened.",
+    "Add the remaining ingredients and seasonings.",
+    "Simmer or cook until tender and flavorful.",
+    "Taste, adjust seasoning, and serve warm."
+  ],
+  "tags": [
+    "cooking",
+    "mexican",
+    "quick",
+    "vegetarian"
+  ],
+  "cuisine": "mexican",
+  "cooking_type": "cooking",
+  "meal_type": "main",
+  "difficulty": "easy",
+  "total_time_minutes": 30
+}

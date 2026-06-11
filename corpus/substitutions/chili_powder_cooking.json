@@ -1,0 +1,49 @@
+{
+  "id": "sub_chili_powder_cooking",
+  "ingredient": "chili powder",
+  "context": "cooking",
+  "substitutes": [
+    {
+      "name": "paprika plus cumin",
+      "ratio": "1 teaspoon chili powder = 1/2 teaspoon paprika plus 1/2 teaspoon cumin",
+      "household_likelihood": "high",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use paprika plus cumin when chili powder is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "cayenne plus paprika",
+      "ratio": "1 teaspoon chili powder = paprika plus a pinch cayenne",
+      "household_likelihood": "medium",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use cayenne plus paprika when chili powder is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "taco seasoning",
+      "ratio": "1 teaspoon chili powder = 1 teaspoon taco seasoning",
+      "household_likelihood": "low",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use taco seasoning when chili powder is unavailable; adjust taste and texture as needed."
+    }
+  ]
+}

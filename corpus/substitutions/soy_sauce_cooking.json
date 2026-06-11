@@ -1,0 +1,49 @@
+{
+  "id": "sub_soy_sauce_cooking",
+  "ingredient": "soy sauce",
+  "context": "cooking",
+  "substitutes": [
+    {
+      "name": "tamari",
+      "ratio": "1 tablespoon soy sauce = 1 tablespoon tamari",
+      "household_likelihood": "high",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use tamari when soy sauce is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "coconut aminos",
+      "ratio": "1 tablespoon soy sauce = 1 tablespoon coconut aminos",
+      "household_likelihood": "medium",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use coconut aminos when soy sauce is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "worcestershire sauce",
+      "ratio": "1 tablespoon soy sauce = 1/2 tablespoon worcestershire plus water",
+      "household_likelihood": "low",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use worcestershire sauce when soy sauce is unavailable; adjust taste and texture as needed."
+    }
+  ]
+}

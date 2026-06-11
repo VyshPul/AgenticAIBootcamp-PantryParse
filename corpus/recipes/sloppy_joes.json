@@ -1,0 +1,75 @@
+{
+  "id": "sloppy_joes",
+  "title": "Sloppy Joes",
+  "description": "Sweet and savory ground beef sandwich filling.",
+  "ingredients": [
+    {
+      "raw": "2 cups ground beef",
+      "name": "ground beef",
+      "quantity": 2,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "2 cups onion",
+      "name": "onion",
+      "quantity": 2,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup tomato sauce",
+      "name": "tomato sauce",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup ketchup",
+      "name": "ketchup",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup mustard",
+      "name": "mustard",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup brown sugar",
+      "name": "brown sugar",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    },
+    {
+      "raw": "1 cup worcestershire sauce",
+      "name": "worcestershire sauce",
+      "quantity": 1,
+      "unit": "cup",
+      "optional": false
+    }
+  ],
+  "instructions": [
+    "Prepare and chop all ingredients.",
+    "Heat oil or fat in a pan over medium heat.",
+    "Cook aromatics until softened.",
+    "Add the remaining ingredients and seasonings.",
+    "Simmer or cook until tender and flavorful.",
+    "Taste, adjust seasoning, and serve warm."
+  ],
+  "tags": [
+    "american",
+    "cooking",
+    "protein",
+    "quick"
+  ],
+  "cuisine": "american",
+  "cooking_type": "cooking",
+  "meal_type": "main",
+  "difficulty": "easy",
+  "total_time_minutes": 25
+}

@@ -1,0 +1,49 @@
+{
+  "id": "sub_garlic_cooking",
+  "ingredient": "garlic",
+  "context": "cooking",
+  "substitutes": [
+    {
+      "name": "garlic powder",
+      "ratio": "1 clove garlic = 1/4 teaspoon garlic powder",
+      "household_likelihood": "high",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use garlic powder when garlic is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "shallot",
+      "ratio": "1 clove garlic = 1 tablespoon minced shallot",
+      "household_likelihood": "medium",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use shallot when garlic is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "onion powder",
+      "ratio": "1 clove garlic = 1/4 teaspoon onion powder",
+      "household_likelihood": "low",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use onion powder when garlic is unavailable; adjust taste and texture as needed."
+    }
+  ]
+}

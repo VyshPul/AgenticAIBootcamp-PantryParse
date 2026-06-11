@@ -1,0 +1,49 @@
+{
+  "id": "sub_baking_soda_baking",
+  "ingredient": "baking soda",
+  "context": "baking",
+  "substitutes": [
+    {
+      "name": "baking powder",
+      "ratio": "1 teaspoon baking soda = 3 teaspoons baking powder and reduce salt",
+      "household_likelihood": "high",
+      "best_for": [
+        "baking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use baking powder when baking soda is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "potassium bicarbonate",
+      "ratio": "1 teaspoon baking soda = 1 teaspoon potassium bicarbonate",
+      "household_likelihood": "medium",
+      "best_for": [
+        "baking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use potassium bicarbonate when baking soda is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "self-rising flour adjustment",
+      "ratio": "Use self-rising flour and omit baking soda where appropriate",
+      "household_likelihood": "low",
+      "best_for": [
+        "baking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use self-rising flour adjustment when baking soda is unavailable; adjust taste and texture as needed."
+    }
+  ]
+}

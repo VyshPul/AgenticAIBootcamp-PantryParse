@@ -1,0 +1,49 @@
+{
+  "id": "sub_sour_cream_cooking",
+  "ingredient": "sour cream",
+  "context": "cooking",
+  "substitutes": [
+    {
+      "name": "plain yogurt",
+      "ratio": "1 cup sour cream = 1 cup plain yogurt",
+      "household_likelihood": "high",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use plain yogurt when sour cream is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "greek yogurt",
+      "ratio": "1 cup sour cream = 1 cup greek yogurt",
+      "household_likelihood": "medium",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use greek yogurt when sour cream is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "cream cheese thinned with milk",
+      "ratio": "1 cup sour cream = 3/4 cup cream cheese plus milk to thin",
+      "household_likelihood": "low",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use cream cheese thinned with milk when sour cream is unavailable; adjust taste and texture as needed."
+    }
+  ]
+}

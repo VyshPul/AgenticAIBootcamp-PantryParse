@@ -1,0 +1,49 @@
+{
+  "id": "sub_plain_yogurt_baking",
+  "ingredient": "plain yogurt",
+  "context": "baking",
+  "substitutes": [
+    {
+      "name": "sour cream",
+      "ratio": "1 cup yogurt = 1 cup sour cream",
+      "household_likelihood": "high",
+      "best_for": [
+        "baking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use sour cream when plain yogurt is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "buttermilk",
+      "ratio": "1 cup yogurt = 1 cup buttermilk with less liquid elsewhere",
+      "household_likelihood": "medium",
+      "best_for": [
+        "baking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use buttermilk when plain yogurt is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "milk plus lemon juice",
+      "ratio": "1 cup yogurt = 1 cup milk plus 1 tablespoon lemon juice for some batters",
+      "household_likelihood": "low",
+      "best_for": [
+        "baking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use milk plus lemon juice when plain yogurt is unavailable; adjust taste and texture as needed."
+    }
+  ]
+}

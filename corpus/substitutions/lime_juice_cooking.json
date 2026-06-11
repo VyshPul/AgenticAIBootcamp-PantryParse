@@ -1,0 +1,49 @@
+{
+  "id": "sub_lime_juice_cooking",
+  "ingredient": "lime juice",
+  "context": "cooking",
+  "substitutes": [
+    {
+      "name": "lemon juice",
+      "ratio": "1 tablespoon lime juice = 1 tablespoon lemon juice",
+      "household_likelihood": "high",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use lemon juice when lime juice is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "vinegar",
+      "ratio": "1 tablespoon lime juice = 1/2 to 1 tablespoon vinegar",
+      "household_likelihood": "medium",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use vinegar when lime juice is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "orange juice plus vinegar",
+      "ratio": "1 tablespoon lime juice = 1 tablespoon orange juice plus a splash vinegar",
+      "household_likelihood": "low",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use orange juice plus vinegar when lime juice is unavailable; adjust taste and texture as needed."
+    }
+  ]
+}

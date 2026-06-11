@@ -1,0 +1,49 @@
+{
+  "id": "sub_mozzarella_cheese_cooking",
+  "ingredient": "mozzarella cheese",
+  "context": "cooking",
+  "substitutes": [
+    {
+      "name": "provolone cheese",
+      "ratio": "1 cup mozzarella = 1 cup provolone",
+      "household_likelihood": "high",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use provolone cheese when mozzarella cheese is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "monterey jack cheese",
+      "ratio": "1 cup mozzarella = 1 cup monterey jack",
+      "household_likelihood": "medium",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use monterey jack cheese when mozzarella cheese is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "cheddar cheese",
+      "ratio": "1 cup mozzarella = 1 cup mild cheddar",
+      "household_likelihood": "low",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use cheddar cheese when mozzarella cheese is unavailable; adjust taste and texture as needed."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "sub_feta_cheese_no_cooking",
+  "ingredient": "feta cheese",
+  "context": "no cooking",
+  "substitutes": [
+    {
+      "name": "goat cheese",
+      "ratio": "1 cup feta = 1 cup goat cheese",
+      "household_likelihood": "high",
+      "best_for": [
+        "no cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use goat cheese when feta cheese is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "ricotta salata",
+      "ratio": "1 cup feta = 1 cup ricotta salata",
+      "household_likelihood": "medium",
+      "best_for": [
+        "no cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use ricotta salata when feta cheese is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "cotija cheese",
+      "ratio": "1 cup feta = 1 cup cotija",
+      "household_likelihood": "low",
+      "best_for": [
+        "no cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use cotija cheese when feta cheese is unavailable; adjust taste and texture as needed."
+    }
+  ]
+}

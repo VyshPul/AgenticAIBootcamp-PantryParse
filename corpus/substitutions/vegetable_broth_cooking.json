@@ -1,0 +1,49 @@
+{
+  "id": "sub_vegetable_broth_cooking",
+  "ingredient": "vegetable broth",
+  "context": "cooking",
+  "substitutes": [
+    {
+      "name": "chicken broth",
+      "ratio": "1 cup vegetable broth = 1 cup chicken broth",
+      "household_likelihood": "high",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use chicken broth when vegetable broth is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "water plus bouillon",
+      "ratio": "1 cup vegetable broth = 1 cup water plus bouillon",
+      "household_likelihood": "medium",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use water plus bouillon when vegetable broth is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "water plus herbs",
+      "ratio": "1 cup vegetable broth = water simmered with herbs and aromatics",
+      "household_likelihood": "low",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use water plus herbs when vegetable broth is unavailable; adjust taste and texture as needed."
+    }
+  ]
+}

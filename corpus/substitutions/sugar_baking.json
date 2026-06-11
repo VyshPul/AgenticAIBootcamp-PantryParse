@@ -1,0 +1,49 @@
+{
+  "id": "sub_sugar_baking",
+  "ingredient": "sugar",
+  "context": "baking",
+  "substitutes": [
+    {
+      "name": "brown sugar",
+      "ratio": "1 cup sugar = 1 cup brown sugar",
+      "household_likelihood": "high",
+      "best_for": [
+        "baking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use brown sugar when sugar is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "honey",
+      "ratio": "1 cup sugar = 3/4 cup honey and reduce liquid slightly",
+      "household_likelihood": "medium",
+      "best_for": [
+        "baking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use honey when sugar is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "maple syrup",
+      "ratio": "1 cup sugar = 3/4 cup maple syrup and reduce liquid slightly",
+      "household_likelihood": "low",
+      "best_for": [
+        "baking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use maple syrup when sugar is unavailable; adjust taste and texture as needed."
+    }
+  ]
+}

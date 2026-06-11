@@ -1,0 +1,49 @@
+{
+  "id": "sub_rice_cooking",
+  "ingredient": "rice",
+  "context": "cooking",
+  "substitutes": [
+    {
+      "name": "quinoa",
+      "ratio": "1 cup rice = 1 cup quinoa cooked separately",
+      "household_likelihood": "high",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use quinoa when rice is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "couscous",
+      "ratio": "1 cup rice = 1 cup couscous for quick dishes",
+      "household_likelihood": "medium",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use couscous when rice is unavailable; adjust taste and texture as needed."
+    },
+    {
+      "name": "orzo",
+      "ratio": "1 cup rice = 1 cup orzo in pilafs",
+      "household_likelihood": "low",
+      "best_for": [
+        "cooking",
+        "everyday recipes",
+        "pantry cooking"
+      ],
+      "avoid_for": [
+        "delicate recipes where the original ingredient is essential"
+      ],
+      "notes": "Use orzo when rice is unavailable; adjust taste and texture as needed."
+    }
+  ]
+}
